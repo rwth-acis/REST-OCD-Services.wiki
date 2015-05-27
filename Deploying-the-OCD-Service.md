@@ -27,3 +27,5 @@ There are a few additional aspects that should be taken under consideration. Fir
 Please keep in mind again that in the case of a public deployment the yGuard log file must not be deployed.
 
 Also, when deploying on a Linux system, make sure with `chmod +x <filename>` that the execution of all relevant scripts and programs is allowed. Besides the scripts to launch the service and the database this includes also the LFR Benchmark Application. Please refer to [Project Structure](Project Structure) for more information.
+
+Remember also that the Security Policy Files of the JRE being used on the server will most likely have to be changed, just like for any other LAS2peer service. Please refer to the LAS2peer Template Project for more information.

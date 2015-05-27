@@ -7,3 +7,5 @@ For the OCD Service to launch correctly the corresponding database must be acces
 # Running the Service
 Once the database is accessible, you can launch the service on a single node LAS2peer network with the scripts _start_network.bat_ or _start_network.sh_ which are located in the _bin_ directory. The service should be running within a few seconds and be available under the basepath _`http://127.0.0.1:8080/ocd/`_.
 
+# Potential Issues
+If you are getting a warning about encryption problems then most likely you forgot to change the Security Policy files of your JRE. This can also happen after a JRE update. Please refer to the Template Service Project for more information.

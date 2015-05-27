@@ -8,7 +8,9 @@ The service is developed using the Eclipse IDE, so we recommend you to stick to 
 
 Please refer to the following pages in order to obtain more information about the OCD Service.
 
++ [Project Structure](Project Structure)
 + [Build Process](Build Process)
 + [Running the OCD Service](Running the OCD Service)
-+ [Database Configuration](Database Configuration)
 + [User Management and Authentication](User Management and Authentication)
++ [Database Configuration](Database Configuration)
++ [Deploying the OCD Service](Deploying the OCD Service)

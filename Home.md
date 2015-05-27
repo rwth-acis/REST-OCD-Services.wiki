@@ -6,6 +6,8 @@ Note that this service is based on the [LAS2peer Template Project](https://githu
 # OCD Service
 The service is developed using the Eclipse IDE, so we recommend you to stick to that tool for any work on this project.
 
+Also, the service is largely based on the commercial yFiles library. You will only be able to run it yourself if you have access to the archive y.jar (and for some purposes the free yguard.jar). The Chair i5 of RWTH Aachen University has a license for that library. If you are affiliated with that institute, please contact somebody to obtain the library.
+
 Please refer to the following pages in order to obtain more information about the OCD Service.
 
 + [Project Structure](Project Structure)

@@ -15,3 +15,5 @@ The _ocd_ directory contains most files apart from the source code which are spe
 + _ivy_: Contains an _ocd_ivy.xml_ file to load the service's dependencies via Ivy. Note that there is an additional _ivy.xml_ and _ivy.settings_ file for dependencies required by LAS2peer under _etc/ivy_ from the root directory.
 + _lfr_: Provides an application from Lancichinetti for calculating the LFR benchmarks he introduced (for directed and weighted graphs). It is compiled once for each Linux and Windows.
 + _test_: Contains a folder with data files for jUnit test input. An additional folder for test output files may be created during the build.
+
+# Other important files

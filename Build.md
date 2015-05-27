@@ -1,5 +1,7 @@
 # Introduction
 The OCD Service is built via Apache Ant. Actually there are two build files, _build.xml_ and _ocd_build.xml_. Please do only use the _ocd_build.xml_. Note that Eclipse might illustrate errors for the build file because aparrently it is not able to resolve the external target dependencies to the second build file correctly. This should not cause an issue.
++teast
++sdg
 
 # Running the Build Rrocess
 

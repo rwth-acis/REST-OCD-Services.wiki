@@ -4,7 +4,7 @@ This page gives you an overview over the file structure of the OCD Service Proje
 # Source Code
 The actual source code of the service is located under _src/main_. Here you will also find the META-INF directory with the persistence.xml that is used for testing purposes. For more information on this aspect take a look at [Database Configuration](Database Configuration).
 
-The source code for the jUnit tests is in _src/test_. This directory includes also the _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ which can be used for database initialisation. For more information please refer to [Build](Build).
+The source code for the jUnit tests is in _src/test_. This directory includes also the _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ which can be used for database initialisation. For more information please refer to [Build Process](Build Process).
 
 # OCD Directory
 The _ocd_ directory contains most files apart from the source code which are specific to the OCD Service. You will find the following subdirectories.
@@ -17,3 +17,6 @@ The _ocd_ directory contains most files apart from the source code which are spe
 + _test_: Contains a folder with data files for jUnit test input. An additional folder for test output files may be created during the build.
 
 # Other important files
++ _ocd_build.xml_: The build file for the OCD Service. Please do only make use of this build file. For more infomation refer to [Build Process](Build Process)
++ _derby.conf_: Upstart script for the Derby database. Please refer to [Deploying the OCD Service] for more information.
++ _ocd.conf_: Upstart script for the OCD service. Please refer to [Deploying the OCD Service] for more information.

@@ -21,4 +21,5 @@ The _ocd_ directory contains most files apart from the source code which are spe
 + _derby.conf_: Upstart script for the Derby database. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
 + _ocd.conf_: Upstart script for the OCD Service. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
 + _bin/start_network.bat_ and _bin/start_network.sh_: Skripts for launching the OCD Service. Please refer to [Running the OCD Service](Running the OCD Service) for more information.
-+ _etc/ant_configuration/user.properties_: Ant property file for user agent generation. Please refer to (Build Process) for more information.
++ _etc/ant_configuration/user.properties_: Ant property file for user agent generation. Please refer to [User Management and Authentication](User Management and Authentication) for more information.
++ _etc/startup/passphrases.txt_: Password storage for preinstalled users. Please refer to [User Management and Authentication](User Management and Authentication) for more information.

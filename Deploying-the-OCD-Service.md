@@ -4,6 +4,9 @@ If you want to deploy the OCD Service (e.g. to a server), the service must first
 # Public Deployment: Obfuscation
 The OCD Service makes heavy use of the archive _y.jar_ which is part of the commercial yFiles framework by yWorks. The Chair i5 of RWTH Aachen University has a license allowing the usage of this software. However, it is not allowed to make this library publicly accessible to others. Therefore, if you intend to deploy the OCD Service on a public machine (accessible to people which are not affiliated with the chair) you must obfuscate that library. For this purpose you will require the archive _yguard.jar_ which is offered for free by yWorks. The _obfuscate_ target will help you with the obfuscation. Please refer to [Build Process](Build Process) for more information. For the obfuscation requirements concerning yFiles and more information on yGuard please refer to the corresponding documentation by yWorks. Also make sure that the yGuard log file under _ocd/yGuard/log.xml_ is not being deployed.
 
+# Linux Autostart
+When deploying on Linux servers you can use the Upstart scripts derby.conf and ocd.conf to ensure that the service will automatically be restarted. Note that they must still be adapted to fit the location of the service's root directoy. Once this is done you can enable the autostart by moving both scripts to the folder _etc/init_ under the system's root directory.
+
 # Additional Aspects
 There are a few additional aspects that should be taken under consideration. First of all, there are several project folders which do not need to be deployed. After completing the build, only the following resources are relevant for the service execution, any others may be removed.
 
@@ -20,4 +23,4 @@ There are a few additional aspects that should be taken under consideration. Fir
 
 Please keep in mind again that in the case of a public deployment the yGuard log file must not be deployed.
 
-Also, when deploying on a Linux system, make sure with `chmod +x <filename>` that the execution of all relevant scripts and programs is allowed. Besides the scripts to launche the service and the database this includes also the LFR Benchmark Application. Please refer to [Project Structure](Project Structure) for more information.
+Also, when deploying on a Linux system, make sure with `chmod +x <filename>` that the execution of all relevant scripts and programs is allowed. Besides the scripts to launch the service and the database this includes also the LFR Benchmark Application. Please refer to [Project Structure](Project Structure) for more information.

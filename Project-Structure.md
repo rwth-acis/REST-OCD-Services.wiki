@@ -1,0 +1,16 @@
+This page gives you an overview over the file structure of the OCD Service Project. The focus will be ser on the _/ocd_ directory where most service specific files are located (aside from the source code). Some other files will be discussed as well. For more information on the remaining files you may refer to the LAS2peer Template Project or LAS2peer documentation.
+
+# Source Code
+The actual source code of the service is located under _/src/main_. Here you will also find the META-INF directory with the persistence.xml that is used for testing purposes. For more information on this aspect take a look at [Database Configuration](Database Configuration).
+
+The source code for the jUnit tests is in _/src/test_. This directory includes also the _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ which can be used for database initialisation. For more information please refer to [Build](Build).
+
+# OCD Directory
+The _/ocd_ directory contains most files apart from the source code which are specific to the OCD Service. You will find the following subdirectories.
+
++ _/bin_: Comprises scripts for launching / shutting down the Derby database server and to launch the ij tool for Derby database monitoring.
++ derby: Contains the Derby properties file configuring the Derby database. Once the database is created, e.g. through certain build targets or by running the OCD service, this will also include the database itself in the _/derby/db_ folder as well as the database log.
++ eclipselink: Contains the actual persistence.xml used for running the service (i.e. for anything other than jUnit testing). Any log files for database creation / dropping created by the EclipseLink JPA persitence provider will also be stored here.
++ ivy: Contains an _ocd_ivy.xml_ file to load the service's dependencies via Ivy. Note that there is an additional _ivy.xml_ and _ivy.settings_ file for dependencies required by LAS2peer under _/etc/ivy_ in the root directory.
++ lfr: Provides an application from Lancichinetti for calculating the LFR benchmarks he introduced (for directed and weighted graphs). It is compiled once for each Linux and Windows.
++ test: Contains a folder with data files for jUnit test input. An additional folder for test output files may be created during the build.

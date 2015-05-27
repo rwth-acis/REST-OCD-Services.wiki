@@ -10,8 +10,8 @@ The source code for the jUnit tests is in _/src/test_. This directory includes a
 The _/ocd_ directory contains most files apart from the source code which are specific to the OCD Service. You will find the following subdirectories.
 
 + _/bin_: Comprises scripts for launching / shutting down the Derby database server and to launch the ij tool for Derby database monitoring.
-+ derby: Contains the Derby properties file configuring the Derby database. Once the database is created, e.g. through certain build targets or by running the OCD service, this will also include the database itself in the _/derby/db_ folder as well as the database log.
-+ eclipselink: Contains the actual persistence.xml used for running the service (i.e. for anything other than jUnit testing). Any log files for database creation / dropping created by the EclipseLink JPA persitence provider will also be stored here.
-+ ivy: Contains an _ocd_ivy.xml_ file to load the service's dependencies via Ivy. Note that there is an additional _ivy.xml_ and _ivy.settings_ file for dependencies required by LAS2peer under _/etc/ivy_ in the root directory.
-+ lfr: Provides an application from Lancichinetti for calculating the LFR benchmarks he introduced (for directed and weighted graphs). It is compiled once for each Linux and Windows.
-+ test: Contains a folder with data files for jUnit test input. An additional folder for test output files may be created during the build.
++ _/derby_: Contains the Derby properties file configuring the Derby database. Once the database is created, e.g. through certain build targets or by running the OCD service, this will also include the database itself in the _/derby/db_ folder as well as the database log.
++ _/eclipselink_: Contains the actual persistence.xml used for running the service (i.e. for anything other than jUnit testing). Any log files for database creation / dropping created by the EclipseLink JPA persitence provider will also be stored here.
++ _/ivy_: Contains an _ocd_ivy.xml_ file to load the service's dependencies via Ivy. Note that there is an additional _ivy.xml_ and _ivy.settings_ file for dependencies required by LAS2peer under _/etc/ivy_ in the root directory.
++ _/lfr_: Provides an application from Lancichinetti for calculating the LFR benchmarks he introduced (for directed and weighted graphs). It is compiled once for each Linux and Windows.
++ _/test_: Contains a folder with data files for jUnit test input. An additional folder for test output files may be created during the build.

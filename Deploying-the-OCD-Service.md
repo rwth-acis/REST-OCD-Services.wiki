@@ -20,4 +20,4 @@ There are a few additional aspects that should be taken under consideration. Fir
 
 Please keep in mind again that in the case of a public deployment the yGuard log file must not be deployed.
 
-Also, when deploying on a Linux system, make sure with `chmod +x <filename>` that the execution of all relevant scripts is allowed.
+Also, when deploying on a Linux system, make sure with `chmod +x <filename>` that the execution of all relevant scripts and programs is allowed. Besides the scripts to launche the service and the database this includes also the LFR Benchmark Application. Please refer to [Project Structure](Project Structure) for more information.

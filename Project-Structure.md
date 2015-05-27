@@ -11,12 +11,16 @@ The _ocd_ directory contains most files apart from the source code which are spe
 
 + _bin_: Comprises scripts for launching and shutting down the Derby database server and to launch the ij tool for Derby database monitoring.
 + _derby_: Contains the Derby properties file configuring the Derby database. Once the database is created, e.g. through certain build targets or by running the OCD service, this will also include the database itself in the _derby/db_ folder as well as the database log.
++ _doca_: Provides an implementation of the socalled Detecting Overlapping Communities Algorithm (DOCA). It is compiled for Windows only and therefore not enabled in the current service configuration.
 + _eclipselink_: Contains the actual persistence.xml used for running the service (i.e. for anything other than jUnit testing). Any log files for database creation or dropping created by the EclipseLink JPA persitence provider will also be stored here.
 + _ivy_: Contains an _ocd_ivy.xml_ file to load the service's dependencies via Ivy. Note that there is an additional _ivy.xml_ and _ivy.settings_ file for dependencies required by LAS2peer under _etc/ivy_ from the root directory.
 + _lfr_: Provides an application from Lancichinetti for calculating the LFR benchmarks he introduced (for directed and weighted graphs). It is compiled once for each Linux and Windows.
 + _test_: Contains a folder with data files for jUnit test input. An additional folder for test output files may be created during the build.
++ _yGuard_: Any log files of the obfuscation process will be stored here. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
 
-# Other important files
+# Other Important Resources
++ _export_: This directory contains a copy of the service jar, the obfuscated service jar and jUnit test reports. Please refer to [Build Process](Build Process) for more information.
++ _service_: This directory contains the service jar. Please refer to [Build Process](Build Process) for more information.
 + _ocd_build.xml_: The build file for the OCD Service. Please do only make use of this build file. Please refer to [Build Process](Build Process) for more information.
 + _derby.conf_: Upstart script for the Derby database. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
 + _ocd.conf_: Upstart script for the OCD Service. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.

@@ -6,5 +6,5 @@ The service is developed using the Eclipse IDE, so we recommend you to stick to 
 
 Please refer to the following pages in order to obtain more information about the OCD Service.
 
-[Build](Build)
-[Running the OCD Service](Running the OCD Service)
++ [Build](Build)
++ [Running the OCD Service](Running the OCD Service)

@@ -17,7 +17,8 @@ The _ocd_ directory contains most files apart from the source code which are spe
 + _test_: Contains a folder with data files for jUnit test input. An additional folder for test output files may be created during the build.
 
 # Other important files
-+ _ocd_build.xml_: The build file for the OCD Service. Please do only make use of this build file. For more infomation refer to [Build Process](Build Process)
++ _ocd_build.xml_: The build file for the OCD Service. Please do only make use of this build file. Please refer to [Build Process](Build Process) for more information.
 + _derby.conf_: Upstart script for the Derby database. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
 + _ocd.conf_: Upstart script for the OCD Service. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
-+ _bin/start_network.bat and _bin/start_network.sh_: Skripts for launching the OCD Service. Please refer to [Running the OCD Service](Running the OCD Service) for more information.
++ _bin/start_network.bat_ and _bin/start_network.sh_: Skripts for launching the OCD Service. Please refer to [Running the OCD Service](Running the OCD Service) for more information.
++ _etc/ant_configuration/user.properties_: Ant property file for user agent generation. Please refer to (Build Process) for more information.

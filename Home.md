@@ -11,7 +11,7 @@ Along with the service we provide a web client on http://cloud37.dbis.rwth-aache
 
 Since the service was developed under the Learning Layers Project you can find a Swagger documentation of the service API on https://api.learning-layers.eu/doc/.
 
-To reduce the barreer, we additionally provide a brief [Integration Tutorial](Integration Tutorial) that shows how you can make use of the service in your application.
+We additionally provide a brief [Integration Tutorial](Integration Tutorial) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.
 
 # The OCD Service
 

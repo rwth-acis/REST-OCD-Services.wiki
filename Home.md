@@ -9,6 +9,8 @@ The OCD Service is publicly accessible via `https://api.learning-layers.eu/ocd/`
 
 Along with the service we provide a web client on http://cloud37.dbis.rwth-aachen.de:9080/ocd which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid user account.
 
+Since the service was developed under the Learning Layers Project you can find a Swagger documentation of the service API on https://api.learning-layers.eu/doc/.
+
 # The OCD Service
 
 ## Important

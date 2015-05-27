@@ -2,12 +2,20 @@
 If you want to deploy the OCD Service (e.g. to a server), the service must first be build. There are two basic alternatives. Either you directly build the project on the machine where it should be deployed, or you build it on some other machine and then move the files to their designated location. You will have to execute the _jar_ target in order to create the service jar. Please refer to [Build Process](Build Process) for more information.
 
 # Public Deployment: Obfuscation
-The OCD Service makes heavy use of the archive _y.jar_ which is part of the commercial yFiles framework by yWorks. The Chair i5 of RWTH Aachen University has a license allowing the usage of this software. However, it is not allowed to make this library publicly accessible to others. Therefore, if you intend to deploy the OCD Service on a public machine (accessible to people which are not affiliated with the chair) you must obfuscate that library. For this purpose you will require the archive _yguard.jar_ which is offered for free by yWorks. The _obfuscate_ target will help you with the obfuscation. Please refer to [Build Process](Build Process) for more information. For the obfuscation requirements concerning yFiles and more information on yGuard please refer to the corresponding documentation by yWorks. Also make sure that the yGuard log file is not being deployed.
+The OCD Service makes heavy use of the archive _y.jar_ which is part of the commercial yFiles framework by yWorks. The Chair i5 of RWTH Aachen University has a license allowing the usage of this software. However, it is not allowed to make this library publicly accessible to others. Therefore, if you intend to deploy the OCD Service on a public machine (accessible to people which are not affiliated with the chair) you must obfuscate that library. For this purpose you will require the archive _yguard.jar_ which is offered for free by yWorks. The _obfuscate_ target will help you with the obfuscation. Please refer to [Build Process](Build Process) for more information. For the obfuscation requirements concerning yFiles and more information on yGuard please refer to the corresponding documentation by yWorks. Also make sure that the yGuard log file under _ocd/yGuard/log.xml_ is not being deployed.
 
 # Additional Aspects
-There are a few additional aspects that should be taken under consideration. First of all, there are several project folders which do not need to be deployed. After completing the build, only the following folders are relevant for the service execution:
+There are a few additional aspects that should be taken under consideration. First of all, there are several project folders which do not need to be deployed. After completing the build, only the following resources are relevant for the service execution, any others may be removed.
 
-+ _etc_ (without _ant_configuration_ and _ivy_)
-+ _lib_
-+ _log_
-+ _ocd_ (yGuard
++ _etc_ directory (without _ant_configuration_ and _ivy_)
++ _lib_ directory
++ _log_ directory
++ _ocd_ directory (without _ivy_, _test_ and _yGuard_)
++ _service_ directory (in the case of a public deployment, the standard service jar must be replaced by the obfuscated one)
++ derby.conf
++ ocd.conf
++ LICENSE
++ NOTICE
++ README.md
+
+Please keep in mind again that in the case of a public deployment the yGuard log file must not be deployed.

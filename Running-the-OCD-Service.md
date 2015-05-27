@@ -4,4 +4,4 @@ Once the database is accessible, you can launch the service on a single node LAS
 
 #Linux Users
 
-On Linux use `chmod +x <filename>` to allow the execution of the scripts.
+Use `chmod +x <filename>` to allow the execution of the scripts.

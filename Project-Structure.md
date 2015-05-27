@@ -10,7 +10,7 @@ The source code for the jUnit tests is in _src/test_. This directory includes al
 The _ocd_ directory contains most files apart from the source code which are specific to the OCD Service. You will find the following subdirectories.
 
 + _bin_: Comprises scripts for launching and shutting down the Derby database server and to launch the ij tool for Derby database monitoring.
-+ _derby_: Contains the Derby properties file configuring the Derby database. Once the database is created, e.g. through certain build targets or by running the OCD service, this will also include the database itself in the _/derby/db_ folder as well as the database log.
++ _derby_: Contains the Derby properties file configuring the Derby database. Once the database is created, e.g. through certain build targets or by running the OCD service, this will also include the database itself in the _derby/db_ folder as well as the database log.
 + _eclipselink_: Contains the actual persistence.xml used for running the service (i.e. for anything other than jUnit testing). Any log files for database creation or dropping created by the EclipseLink JPA persitence provider will also be stored here.
 + _ivy_: Contains an _ocd_ivy.xml_ file to load the service's dependencies via Ivy. Note that there is an additional _ivy.xml_ and _ivy.settings_ file for dependencies required by LAS2peer under _etc/ivy_ from the root directory.
 + _lfr_: Provides an application from Lancichinetti for calculating the LFR benchmarks he introduced (for directed and weighted graphs). It is compiled once for each Linux and Windows.

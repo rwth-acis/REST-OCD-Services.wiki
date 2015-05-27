@@ -10,6 +10,8 @@ There are two dependencies which will be missing and must be added manually to t
 + _y.jar_ forms part of the commercial yFiles library by yWorks which is not publicly available. Therefore you will have to add it manually to the project. The Chair i5 of RWTH Aachen University has a license for the library, so please contact somebody to obtain access. This will obviously only be possible if you are somehow affiliated with the Chair.
 + _yguard.jar_ is a free obfuscation tool by yWorks which is only required for public deployment of the service. Refer to [Deploying the OCD Service](Deploying the OCD Service) for more information. You can probably do without it.
 
+In addition to that, as with any LAS2peer service you will have to change the Security Policy files of your JRE in case that has not already been done. Please refer to the LAS2peer Template Project for more information.
+
 ## Linux Users
 Please make sure that the program _ocd/lfr/LfrBenchmarkLinux_ is executable (via `chmod +x <filename>`).
 

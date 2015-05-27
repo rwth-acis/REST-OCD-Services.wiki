@@ -1,0 +1,25 @@
+# Introduction
+The OCD Service is built via Apache Ant. Actually there are two build files, _build.xml_ and _ocd_build.xml_. Please do only use the _ocd_build.xml_. Note that Eclipse might illustrate errors for the build file because aparrently it is not able to resolve the external target dependencies to the second build file correctly. This should not cause an issue.
+
+# Running the Build Rrocess
+
+## First Build
+When you are going to run the build process the very first time, please make sure to run the target _get_deps_ in order to obtain all dependencies.
+
+## General Build
+There are numerous targets which can be run. This summarizes the most important ones:
+*jar: Generates the service jar in the _/service_ and the _/export/jars_ directory.
+*generate_configs: Generates the user and service agents as specified in _etc/ant_configuration_.
+*junit: Runs all jUnit tests (except _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_)
+*obfuscate: Generates an obfuscated service jar in the _/export/obfuscated_ directory. 
+*setup_database: This is intended for automatically populating the database for presentation or debugging purposes. It is not required in any way to actually make the database work. The database is set up by running _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ as a jUnit test. You can adapt the code in any way that suits your needs.
+*all: Runs all of the above except _setup_database_.
+
+
+# Potential Issues
+
+## Linux Users
+The system was mainly tested on Windows so far. For Linux there is still a small issue with the Ant Build. In case you receive an exception that the database ("db") could not be created, please do manually remove the directory "db" from the ocd/derby directory before the build.
+
+## Ensure Derby Database is not Running.
+In case there are any issues, e.g. because a file could not be deleted, make sure that the database server is not running. To do so, you may run the shutdown_derby_server.bat (for Windows) or shutdown_derby_server.sh (for Linux) in the ocd/bin directory.

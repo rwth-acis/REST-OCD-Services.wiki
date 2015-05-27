@@ -7,15 +7,15 @@ The OCD Service is built via Apache Ant. Actually there are two build files, _bu
 When you are going to run the build process the very first time, please make sure to run the target _get_deps_ in order to obtain all dependencies.
 
 ## Linux Users
-Please make sure that the program _/ocd/lfr/LfrBenchmarkLinux_ is executable (via `chmod +x <filename>`).
+Please make sure that the program _ocd/lfr/LfrBenchmarkLinux_ is executable (via `chmod +x <filename>`).
 
 ## General Build
 There are numerous targets which can be run. This summarizes the most important ones:
-+ jar: Generates the service jar in the _/service_ and the _/export/jars_ directory.
++ jar: Generates the service jar in the _service_ and the _export/jars_ directory.
 + generate_configs: Generates the user and service agents as specified in _etc/ant_configuration_.
-+ junit: Runs all jUnit tests (except _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_)
-+ obfuscate: Generates an obfuscated service jar in the _/export/obfuscated_ directory. 
-+ setup_database: This is intended for automatically populating the database for presentation or debugging purposes. It is not required in any way to actually make the database work. The database is set up by running _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ as a jUnit test. You can adapt the code in any way that suits your needs.
++ junit: Runs all jUnit tests (except _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_)
++ obfuscate: Generates an obfuscated service jar in the _export/obfuscated_ directory. 
++ setup_database: This is intended for automatically populating the database for presentation or debugging purposes. It is not required in any way to actually make the database work. The database is set up by running _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ as a jUnit test. You can adapt the code in any way that suits your needs.
 + all: Runs all of the above except _setup_database_.
 
 

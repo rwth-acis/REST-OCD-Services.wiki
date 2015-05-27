@@ -19,3 +19,5 @@ There are a few additional aspects that should be taken under consideration. Fir
 + README.md
 
 Please keep in mind again that in the case of a public deployment the yGuard log file must not be deployed.
+
+Also, when deploying on a Linux system, make sure with `chmod +x <filename>` that the execution of all relevant scripts is allowed.

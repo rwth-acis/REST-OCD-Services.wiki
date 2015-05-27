@@ -7,7 +7,7 @@ Note that this service is based on the [LAS2peer Template Project](https://githu
 
 The OCD Service is publicly accessible via `https://api.learning-layers.eu/ocd/`. Please note that you should get a user account to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. To obtain a user account, please contact a responsible person from Chair i5 of RWTH Aachen University. For information on user authentication please refer to [User Management and Authentication](User Management and Authentication).
 
-Along with the service we provide a web client on http://cloud37.dbis.rwth-aachen.de:9080/ocd which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client).
+Along with the service we provide a web client on http://cloud37.dbis.rwth-aachen.de:9080/ocd which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid user account.
 
 # The OCD Service
 

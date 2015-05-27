@@ -8,12 +8,12 @@ When you are going to run the build process the very first time, please make sur
 
 ## General Build
 There are numerous targets which can be run. This summarizes the most important ones:
-+jar: Generates the service jar in the _/service_ and the _/export/jars_ directory.
-+generate_configs: Generates the user and service agents as specified in _etc/ant_configuration_.
-+junit: Runs all jUnit tests (except _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_)
-+obfuscate: Generates an obfuscated service jar in the _/export/obfuscated_ directory. 
-+setup_database: This is intended for automatically populating the database for presentation or debugging purposes. It is not required in any way to actually make the database work. The database is set up by running _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ as a jUnit test. You can adapt the code in any way that suits your needs.
-+all: Runs all of the above except _setup_database_.
++ jar: Generates the service jar in the _/service_ and the _/export/jars_ directory.
++ generate_configs: Generates the user and service agents as specified in _etc/ant_configuration_.
++ junit: Runs all jUnit tests (except _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_)
++ obfuscate: Generates an obfuscated service jar in the _/export/obfuscated_ directory. 
++ setup_database: This is intended for automatically populating the database for presentation or debugging purposes. It is not required in any way to actually make the database work. The database is set up by running _/src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ as a jUnit test. You can adapt the code in any way that suits your needs.
++ all: Runs all of the above except _setup_database_.
 
 
 # Potential Issues

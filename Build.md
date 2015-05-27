@@ -19,7 +19,7 @@ There are numerous targets which can be run. This summarizes the most important 
 # Potential Issues
 
 ## Linux Users
-The system was mainly tested on Windows so far. For Linux there is still a small issue with the Ant Build. In case you receive an exception that the database ("db") could not be created, please do manually remove the directory "db" from the ocd/derby directory before the build.
+The system was mainly tested on Windows so far. For Linux there is still a small issue with the Ant Build. In case you receive an exception that the database (_db_) could not be created, please do manually remove the directory _db_ from the _ocd/derby_ directory before the build.
 
 ## Derby Database Running
 In case there are any issues, e.g. because a file could not be deleted, make sure before the build that the derby database server is not running. To do so, you may run the _shutdown_derby_server.bat_ (for Windows) or _shutdown_derby_server.sh_ (for Linux) in the _ocd/bin_ directory.

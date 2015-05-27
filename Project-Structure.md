@@ -18,5 +18,6 @@ The _ocd_ directory contains most files apart from the source code which are spe
 
 # Other important files
 + _ocd_build.xml_: The build file for the OCD Service. Please do only make use of this build file. For more infomation refer to [Build Process](Build Process)
-+ _derby.conf_: Upstart script for the Derby database. Please refer to [Deploying the OCD Service] for more information.
-+ _ocd.conf_: Upstart script for the OCD service. Please refer to [Deploying the OCD Service] for more information.
++ _derby.conf_: Upstart script for the Derby database. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
++ _ocd.conf_: Upstart script for the OCD Service. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
++ _bin/start_network.bat and _bin/start_network.sh_: Skripts for launching the OCD Service. Please refer to [Running the OCD Service](Running the OCD Service) for more information.

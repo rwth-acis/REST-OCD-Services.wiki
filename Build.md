@@ -6,6 +6,9 @@ The OCD Service is built via Apache Ant. Actually there are two build files, _bu
 ## First Build
 When you are going to run the build process the very first time, please make sure to run the target _get_deps_ in order to obtain all dependencies.
 
+## Linux Users
+Please make sure that the program _/ocd/lfr/LfrBenchmarkLinux_ is executable (via `chmod +x`).
+
 ## General Build
 There are numerous targets which can be run. This summarizes the most important ones:
 + jar: Generates the service jar in the _/service_ and the _/export/jars_ directory.

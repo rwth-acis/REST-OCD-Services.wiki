@@ -12,7 +12,7 @@ Please make sure that the program _ocd/lfr/LfrBenchmarkLinux_ is executable (via
 ## General Build
 There are numerous targets which can be run. This summarizes the most important ones:
 + _jar_: Generates the service jar in the _service_ and a copy in the _export/jars_ directory. This archive is required for running the service.
-+ _generate_configs_: Generates the user and service agents as specified in _etc/ant_configuration_.
++ _generate_configs_: Generates the user and service agents as specified in _etc/ant_configuration_. The users will be loaded when the service (or more precisely the underlying LAS2peer node) is launched.
 + _junit_: Runs all jUnit tests (except _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_)
 + _obfuscate_: Generates an obfuscated service jar in the _export/obfuscated_ directory. 
 + _setup_database_: This is intended for automatically populating the database for presentation or debugging purposes. It is not required in any way to actually make the database work. The database is set up by running _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ as a jUnit test. You can adapt the code in any way that suits your needs.

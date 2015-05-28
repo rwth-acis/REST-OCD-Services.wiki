@@ -9,9 +9,9 @@ All responses other than actual graph and cover data (which has the specified ou
 
 ## Available graphs
 
-GET graphs 
+GET graphs
 
-Returns the ids (or meta information) of multiple graphs.
+Returns the ids (or meta information) of multiple graphs. Optional query parameters.
 
 + _firstIndex_: The result list index of the first id to return. Defaults to 0.
 + _length_: The (maximum) number of ids to return. Defaults to Long.MAX_VALUE.

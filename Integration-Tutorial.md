@@ -21,7 +21,7 @@ Returns the ids (or meta information) of multiple graphs. Optional query paramet
 
 ## Upload
 
-`POST graphs?name=myGraph;creationType=UNDEFINED;inputFormat=UNWEIGHTED_EDGE_LIST;doMakeUndirected=FALSE`
+`POST graphs`
 
 Uploads a graph. The data describing the graph is sent in the request body in accordance with the input format. Returns the graph id.
 

@@ -11,8 +11,9 @@ All responses other than actual graph and cover data (which has the specified ou
 
 `GET graphs`
 
-Returns the ids (or meta information) of multiple graphs. Optional query parameters.
+Returns the ids (or meta information) of multiple graphs.
 
+Optional query parameters are:
 + _firstIndex_: The result list index of the first id to return. Defaults to 0.
 + _length_: The (maximum) number of ids to return. Defaults to Long.MAX_VALUE.
 + _includeMeta_: If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
@@ -25,16 +26,25 @@ Returns the ids (or meta information) of multiple graphs. Optional query paramet
 
 Uploads a graph. The data describing the graph is sent in the request body in accordance with the input format. Returns the graph id.
 
-Optional parameters are:
+Optional query parameters are:
 + _name_: Any arbitrary String to name the graph. Defaults to _unnamed_.
 + _creationType_: Meta information desrcibing based on what the graph was created. Allowed values are _REAL_WORLD_ (based on real world data), NEWMAN (based on the Newman Benchmark Model), LFR (based on the LFR Benchmark Model) and _UNDEFINED_. Defaults to _UNDEFINED_.
 + _inputFormat_: The name of the graph input format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_, _UNWEIGHTED_EDGE_LIST_, _NODE_WEIGHTED_EDGE_LIST_ and _GML_. Note that only some of these format allow to pass edge weights. Defaults to _GRAHP_ML_.
-+ _doMakeUndirected_: Optional query parameter. Defines whether directed edges shall be turned into undirected edges (TRUE) or not (FALSE). Defaults to _FALSE_
++ _doMakeUndirected_: Optional query parameter. Defines whether directed edges shall be turned into undirected edges (TRUE) or not (FALSE). Defaults to _FALSE_.
 
-## Download
+## Retrieve
 
-Returns the graph in accordance with the output format. 
+`GET graphs/{graphId}`
 
+Returns the graph with id `{graphId}` in accordance with the specified output format.
 
+Optional query parameters are:
++ ouputFormat The name of the graph output format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_ and _META_XML_. Defaults to _GRAPH_ML_.
+
+## Delete
+
+`DELETE graphs/{graphId}`
+
+Deletes the graph with id `{graphId}` and all covers belonging to it. Returns a confirmation.
 
 # Covers

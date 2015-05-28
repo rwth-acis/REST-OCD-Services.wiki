@@ -3,19 +3,38 @@ This tutorial will give you a brief explanation about how to handle the OCD Serv
 
 However this is only a fraction of what the service actually allows and for some of the requests presented here there exist also further optional parameters. Other functionalities include for instance the execution of metrics to determine the quality of the calculated covers or the computation of benchmark graphs and covers for the generation of standardized testing data. For a complete overview over the Service API you should refer to the OCD Service's Swagger documentation (or the source code).
 
+All responses other than actual graph and cover data (which has the specified output format) are sent in XML format.
+
 # Graphs
 
-## Import
+## Available graphs
+
+GET graphs 
+
+Returns the ids (or meta information) of multiple graphs.
+
++ _firstIndex_: The result list index of the first id to return. Defaults to 0.
++ _length_: The (maximum) number of ids to return. Defaults to Long.MAX_VALUE.
++ _includeMeta_: If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
++ _executionStatuses_: If set only those graphs are returned whose creation method has one of the given ExecutionStatus names. This is only relevant with respect to graphs created by benchmark models. Allowed values are _WAITING_ (graph computation has not started yet), ,_RUNNING_ (graph computation is in progress),_COMPLETED_ (graph computation has finished) and _ERROR_ (An error has occured during graph computation). Uploaded graphs will always have the execution status _COMPLETED_. Multiple status names are separated with the "-" delimiter. Defaults to the empty string which equals all statuses.
+
+
+## Upload
 
 `POST graphs?name=myGraph;creationType=UNDEFINED;inputFormat=UNWEIGHTED_EDGE_LIST;doMakeUndirected=FALSE`
 
-Imports a graph. The data describing the graph is sent in the request body in accordance with the input format.
+Uploads a graph. The data describing the graph is sent in the request body in accordance with the input format. Returns the graph id.
 
 Optional parameters are:
 + _name_: Any arbitrary String to name the graph. Defaults to _unnamed_.
 + _creationType_: Meta information desrcibing based on what the graph was created. Allowed values are _REAL_WORLD_ (based on real world data), NEWMAN (based on the Newman Benchmark Model), LFR (based on the LFR Benchmark Model) and _UNDEFINED_. Defaults to _UNDEFINED_.
 + _inputFormat_: The name of the graph input format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_, _UNWEIGHTED_EDGE_LIST_, _NODE_WEIGHTED_EDGE_LIST_ and _GML_. Note that only some of these format allow to pass edge weights. Defaults to _GRAHP_ML_.
 + _doMakeUndirected_: Optional query parameter. Defines whether directed edges shall be turned into undirected edges (TRUE) or not (FALSE). Defaults to _FALSE_
+
+## Download
+
+Returns the graph in accordance with the output format. 
+
 
 
 # Covers

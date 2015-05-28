@@ -9,7 +9,7 @@ All responses other than actual graph and cover data (which has the specified ou
 
 ## Available graphs
 
-GET graphs
+`GET graphs`
 
 Returns the ids (or meta information) of multiple graphs. Optional query parameters.
 

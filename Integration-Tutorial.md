@@ -14,8 +14,8 @@ Imports a graph. The data describing the graph is sent in the request body in ac
 Optional parameters are:
 + _name_: Any arbitrary String to name the graph. Defaults to _unnamed_.
 + _creationType_: Meta information desrcibing based on what the graph was created. Allowed values are _REAL_WORLD_ (based on real world data), NEWMAN (based on the Newman Benchmark Model), LFR (based on the LFR Benchmark Model) and _UNDEFINED_. Defaults to _UNDEFINED_.
-+_inputFormat_: The name of the graph input format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_, _UNWEIGHTED_EDGE_LIST_, _NODE_WEIGHTED_EDGE_LIST_ and _GML_. Note that only some of these format allow to pass edge weights. Defaults to _GRAHP_ML_.
-+_doMakeUndirected_:Optional query parameter. Defines whether directed edges shall be turned into undirected edges (TRUE) or not (FALSE). Defaults to _FALSE_
++ _inputFormat_: The name of the graph input format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_, _UNWEIGHTED_EDGE_LIST_, _NODE_WEIGHTED_EDGE_LIST_ and _GML_. Note that only some of these format allow to pass edge weights. Defaults to _GRAHP_ML_.
++ _doMakeUndirected_: Optional query parameter. Defines whether directed edges shall be turned into undirected edges (TRUE) or not (FALSE). Defaults to _FALSE_
 
 
 # Covers

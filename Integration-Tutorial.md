@@ -90,5 +90,4 @@ where optionally more information may be included to set the algorithm's executi
 Optional query parameters are:
 + _name_: The name for the cover. Defaults to _unnamed_.
 + _algorithm_: The algorithm to execute. Allowed values are _RANDOM_WALK_LABEL_PROPAGATION_ALGORITHM_, _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_, _EXTENDED_SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_, _SSK_ALGORITHM_, _LINK_COMMUNITIES_ALGORITHM_, _WEIGHTED_LINK_COMMUNITIES_ALGORITHM, CLIZZ_ALGORITHM_, _MERGING_OF_OVERLAPPING_COMMUNITIES_ALGORITHM_ and _BINARY_SEARCH_RANDOM_WALK_LABEL_PROPAGATION_ALGORITHM_. Defaults to _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_.
-+ _content_: A parameter xml defining any non-default parameters passed to the algorithm.
-+ _componentNodeCountFilter_: The component node count filter applied by the OcdAlgorithmExecutor.
++ _componentNodeCountFilter_: May be set to a natural number to consider each connected component of a size smaller than the filter as one separate single community (independent of the algorithm).

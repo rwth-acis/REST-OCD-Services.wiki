@@ -59,6 +59,6 @@ Optional query parameters are:
 + _firstIndex_ The result list index of the first id to return. Defaults to 0.
 + _length_ The number of ids to return. Defaults to Long.MAX_VALUE.
 + _includeMeta_ If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
-+ _executionStatuses_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
-+ _metricExecutionStatuses_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
++ _executionStatuses_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter. Essentially, this way it is possible to filter out or only retrieve covers which are still being computed.
++ _metricExecutionStatuses_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter. Essentially, this way it is possible to obtain only covers for which metrics are being calculated.
 + _graphId_ If set only those covers are returned that are based on the corresponding graph.

@@ -17,7 +17,7 @@ Optional query parameters are:
 + _firstIndex_: The result list index of the first id to return. Defaults to 0.
 + _length_: The (maximum) number of ids to return. Defaults to Long.MAX_VALUE.
 + _includeMeta_: If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
-+ _executionStatuses_: If set only those graphs are returned whose creation method has one of the given ExecutionStatus names. This is only relevant with respect to graphs created by benchmark models. Allowed values are _WAITING_ (graph computation has not started yet), ,_RUNNING_ (graph computation is in progress),_COMPLETED_ (graph computation has finished) and _ERROR_ (An error has occured during graph computation). Uploaded graphs will always have the execution status _COMPLETED_. Multiple status names are separated with the "-" delimiter. Defaults to the empty string which is equivalent to all statuses.
++ _executionStatuses_: If set only those graphs are returned whose creation method has one of the given ExecutionStatus names. This is only relevant with respect to graphs created by benchmark models. Allowed values are _WAITING_ (graph computation has not started yet), _RUNNING_ (graph computation is in progress), _COMPLETED_ (graph computation has finished) and _ERROR_ (An error has occured during graph computation). Uploaded graphs will always have the execution status _COMPLETED_. Multiple status names are separated with the "-" delimiter. Defaults to the empty string which is equivalent to all statuses.
 
 
 ## Upload
@@ -39,7 +39,7 @@ Optional query parameters are:
 Returns the graph with id `{graphId}` in accordance with the specified output format.
 
 Optional query parameters are:
-+ _ouputFormat_ The name of the graph output format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_ and _META_XML_. Defaults to _GRAPH_ML_.
++ _ouputFormat_: The name of the graph output format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_ and _META_XML_. Defaults to _GRAPH_ML_.
 
 ## Delete
 
@@ -56,12 +56,12 @@ Deletes the graph with id `{graphId}` and all covers belonging to it. Returns a 
 Returns the ids (or meta information) of multiple covers.
 
 Optional query parameters are:
-+ _firstIndex_ The result list index of the first id to return. Defaults to 0.
-+ _length_ The number of ids to return. Defaults to _Long.MAX_VALUE_.
-+ _includeMeta_ If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
-+ _executionStatuses_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Allowed values are _WAITING_ (cover computation has not started yet), _RUNNING_ (cover computation is in progress), _COMPLETED_ (cover computation has finished) and _ERROR_ (An error has occured during cover computation). Uploaded covers will always have the execution status _COMPLETED_. Multiple status names are separated using the "-" delimiter. Defaults to the empty string which is equivalent to all statuses.
-+ _metricExecutionStatuses_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Allowed values are _WAITING_ (metric computation has not started yet), _RUNNING_ (metric computation is in progress), _COMPLETED_ (metric computation has finished) and _ERROR_ (An error has occured during metric computation). Multiple status names are separated using the "-" delimiter. Defaults to the empty string which results in not filtering out any covers.
-+ _graphId_ If set only those covers are returned that are based on the corresponding graph.
++ _firstIndex_: The result list index of the first id to return. Defaults to 0.
++ _length_: The number of ids to return. Defaults to _Long.MAX_VALUE_.
++ _includeMeta_: If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
++ _executionStatuses_: If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Allowed values are _WAITING_ (cover computation has not started yet), _RUNNING_ (cover computation is in progress), _COMPLETED_ (cover computation has finished) and _ERROR_ (An error has occured during cover computation). Uploaded covers will always have the execution status _COMPLETED_. Multiple status names are separated using the "-" delimiter. Defaults to the empty string which is equivalent to all statuses.
++ _metricExecutionStatuses_: If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Allowed values are _WAITING_ (metric computation has not started yet), _RUNNING_ (metric computation is in progress), _COMPLETED_ (metric computation has finished) and _ERROR_ (An error has occured during metric computation). Multiple status names are separated using the "-" delimiter. Defaults to the empty string which results in not filtering out any covers.
++ _graphId_: If set only those covers are returned that are based on the corresponding graph.
 
 ## Retrieve
 
@@ -70,10 +70,25 @@ Optional query parameters are:
 Returns the cover with id `{coverId}` belonging to the graph with id `{graphId}` in a specified format.
 
 Optional query parameters are:
-+ outputFormat The cover output format. Allowed values are _META_XML_, _DEFAULT_XML_ and _LABELED_MEMBERSHIP_MATRIX_. Detaults to _LABELED_MEMBERSHIP_MATRIX_.
++ _outputFormat_: The cover output format. Allowed values are _META_XML_, _DEFAULT_XML_ and _LABELED_MEMBERSHIP_MATRIX_. Detaults to _LABELED_MEMBERSHIP_MATRIX_.
 
 ## Delete
 
 `DELETE covers/{coverId}/graphs/{graphId}`
 
 Deletes the cover with id `{coverId}` belonging to the graph with id `{graphId}`. If the cover is still being created by an algorithm, the algorithm is terminated. If the cover is still being created by a ground truth benchmark, the benchmark is terminated and the corresponding graph is deleted as well. If metrics are running on the cover, they are terminated.
+
+## Compute
+
+`POST covers/graphs/{graphId}/algorithms`
+
+Creates a new cover by running an overlapping community detection algorithm on the graph with id `{graphId}`. The graph must have the creation method status completed. The request body must have the format
+`<parameters>`
+`</parameters>`
+where optionally more information may be included to set the algorithm's execution parameters different from the default settings.
+
+Optional query parameters are:
++ _name_: The name for the cover. Defaults to _unnamed_.
++ _algorithm_: The algorithm to execute. Allowed values are _RANDOM_WALK_LABEL_PROPAGATION_ALGORITHM_, _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_, _EXTENDED_SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_, _SSK_ALGORITHM_, _LINK_COMMUNITIES_ALGORITHM_, _WEIGHTED_LINK_COMMUNITIES_ALGORITHM, CLIZZ_ALGORITHM_, _MERGING_OF_OVERLAPPING_COMMUNITIES_ALGORITHM_ and _BINARY_SEARCH_RANDOM_WALK_LABEL_PROPAGATION_ALGORITHM_. Defaults to _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_.
++ _content_: A parameter xml defining any non-default parameters passed to the algorithm.
++ _componentNodeCountFilter_: The component node count filter applied by the OcdAlgorithmExecutor.

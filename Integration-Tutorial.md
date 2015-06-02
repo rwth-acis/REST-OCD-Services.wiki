@@ -56,9 +56,9 @@ Deletes the graph with id `{graphId}` and all covers belonging to it. Returns a 
 Returns the ids (or meta information) of multiple covers.
 
 Optional query parameters are:
-+ _firstIndexStr_ The result list index of the first id to return. Defaults to 0.
-+ _lengthStr_ The number of ids to return. Defaults to Long.MAX_VALUE.
-+ _includeMetaStr_ If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
-+ _executionStatusesStr_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
-+ _metricExecutionStatusesStr_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
-+ _graphIdStr_ If set only those covers are returned that are based on the corresponding graph.
++ _firstIndex_ The result list index of the first id to return. Defaults to 0.
++ _length_ The number of ids to return. Defaults to Long.MAX_VALUE.
++ _includeMeta_ If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
++ _executionStatuses_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
++ _metricExecutionStatuses_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
++ _graphId_ If set only those covers are returned that are based on the corresponding graph.

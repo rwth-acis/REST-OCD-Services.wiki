@@ -17,7 +17,7 @@ Optional query parameters are:
 + _firstIndex_: The result list index of the first id to return. Defaults to 0.
 + _length_: The (maximum) number of ids to return. Defaults to Long.MAX_VALUE.
 + _includeMeta_: If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
-+ _executionStatuses_: If set only those graphs are returned whose creation method has one of the given ExecutionStatus names. This is only relevant with respect to graphs created by benchmark models. Allowed values are _WAITING_ (graph computation has not started yet), ,_RUNNING_ (graph computation is in progress),_COMPLETED_ (graph computation has finished) and _ERROR_ (An error has occured during graph computation). Uploaded graphs will always have the execution status _COMPLETED_. Multiple status names are separated with the "-" delimiter. Defaults to the empty string which equals all statuses.
++ _executionStatuses_: If set only those graphs are returned whose creation method has one of the given ExecutionStatus names. This is only relevant with respect to graphs created by benchmark models. Allowed values are _WAITING_ (graph computation has not started yet), ,_RUNNING_ (graph computation is in progress),_COMPLETED_ (graph computation has finished) and _ERROR_ (An error has occured during graph computation). Uploaded graphs will always have the execution status _COMPLETED_. Multiple status names are separated with the "-" delimiter. Defaults to the empty string which is equivalent to all statuses.
 
 
 ## Upload
@@ -57,8 +57,23 @@ Returns the ids (or meta information) of multiple covers.
 
 Optional query parameters are:
 + _firstIndex_ The result list index of the first id to return. Defaults to 0.
-+ _length_ The number of ids to return. Defaults to Long.MAX_VALUE.
++ _length_ The number of ids to return. Defaults to _Long.MAX_VALUE_.
 + _includeMeta_ If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
-+ _executionStatuses_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter. Essentially, this way it is possible to filter out or only retrieve covers which are still being computed.
-+ _metricExecutionStatuses_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter. Essentially, this way it is possible to obtain only covers for which metrics are being calculated.
++ _executionStatuses_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Allowed values are _WAITING_ (cover computation has not started yet), _RUNNING_ (cover computation is in progress), _COMPLETED_ (cover computation has finished) and _ERROR_ (An error has occured during cover computation). Uploaded covers will always have the execution status _COMPLETED_. Multiple status names are separated using the "-" delimiter. Defaults to the empty string which is equivalent to all statuses.
++ _metricExecutionStatuses_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Allowed values are _WAITING_ (metric computation has not started yet), _RUNNING_ (metric computation is in progress), _COMPLETED_ (metric computation has finished) and _ERROR_ (An error has occured during metric computation). Multiple status names are separated using the "-" delimiter. Defaults to the empty string which results in not filtering out any covers.
 + _graphId_ If set only those covers are returned that are based on the corresponding graph.
+
+## Retrieve
+
+`GET covers/{coverId}/graphs/{graphId}`
+
+Returns the cover with id `{coverId}` belonging to the graph with id `{graphId}` in a specified format.
+
+Optional query parameters are:
++ outputFormat The cover output format. Allowed values are _META_XML_, _DEFAULT_XML_ and _LABELED_MEMBERSHIP_MATRIX_. Detaults to _LABELED_MEMBERSHIP_MATRIX_.
+
+## Delete
+
+`DELETE covers/{coverId}/graphs/{graphId}`
+
+Deletes the cover with id `{coverId}` belonging to the graph with id `{graphId}`. If the cover is still being created by an algorithm, the algorithm is terminated. If the cover is still being created by a ground truth benchmark, the benchmark is terminated and the corresponding graph is deleted as well. If metrics are running on the cover, they are terminated.

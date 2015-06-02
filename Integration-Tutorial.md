@@ -15,7 +15,7 @@ Returns the ids (or meta information) of multiple graphs.
 
 Optional query parameters are:
 + _firstIndex_: The result list index of the first id to return. Defaults to 0.
-+ _length_: The (maximum) number of ids to return. Defaults to Long.MAX_VALUE.
++ _length_: The (maximum) number of ids to return. Defaults to _Long.MAX_VALUE_.
 + _includeMeta_: If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
 + _executionStatuses_: If set only those graphs are returned whose creation method has one of the given ExecutionStatus names. This is only relevant with respect to graphs created by benchmark models. Allowed values are _WAITING_ (graph computation has not started yet), _RUNNING_ (graph computation is in progress), _COMPLETED_ (graph computation has finished) and _ERROR_ (An error has occured during graph computation). Uploaded graphs will always have the execution status _COMPLETED_. Multiple status names are separated with the "-" delimiter. Defaults to the empty string which is equivalent to all statuses.
 

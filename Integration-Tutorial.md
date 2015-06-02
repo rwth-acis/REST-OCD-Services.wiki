@@ -7,7 +7,7 @@ All responses other than actual graph and cover data (which has the specified ou
 
 # Graphs
 
-## Available graphs
+## List Available Graphs
 
 `GET graphs`
 
@@ -39,7 +39,7 @@ Optional query parameters are:
 Returns the graph with id `{graphId}` in accordance with the specified output format.
 
 Optional query parameters are:
-+ ouputFormat The name of the graph output format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_ and _META_XML_. Defaults to _GRAPH_ML_.
++ _ouputFormat_ The name of the graph output format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_ and _META_XML_. Defaults to _GRAPH_ML_.
 
 ## Delete
 
@@ -48,3 +48,17 @@ Optional query parameters are:
 Deletes the graph with id `{graphId}` and all covers belonging to it. Returns a confirmation.
 
 # Covers
+
+## List Available Covers
+
+`GET covers`
+
+Returns the ids (or meta information) of multiple covers.
+
+Optional query parameters are:
++ _firstIndexStr_ The result list index of the first id to return. Defaults to 0.
++ _lengthStr_ The number of ids to return. Defaults to Long.MAX_VALUE.
++ _includeMetaStr_ If TRUE, instead of the ids the META XML of each graph is returned. Defaults to FALSE.
++ _executionStatusesStr_ If set only those covers are returned whose creation method status corresponds to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
++ _metricExecutionStatusesStr_ If set only those covers are returned that have a corresponding metric log with a status corresponding to one of the given ExecutionStatus names. Multiple status names are separated using the "-" delimiter.
++ _graphIdStr If set only those covers are returned that are based on the corresponding graph.

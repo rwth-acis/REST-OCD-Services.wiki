@@ -6,7 +6,8 @@ The OCD Service is built via Apache Ant. Actually there are two build files, _bu
 ## First Build
 When you are going to run the build process the very first time, please make sure to run the target _get_deps_ in order to obtain all dependencies.
 
-There are two dependencies which will be missing and must be added manually to the _lib_ folder:
+There are three dependencies which will be missing and must be added manually to the _lib_ folder:
++ _sbbi-upnplib-1.0.4.jar_
 + _y.jar_ forms part of the commercial yFiles library by yWorks which is not publicly available. Therefore you will have to add it manually to the project. The Chair i5 of RWTH Aachen University has a license for the library, so please contact somebody to obtain access. This will obviously only be possible if you are somehow affiliated with the Chair.
 + _yguard.jar_ is a free obfuscation tool by yWorks which is only required for public deployment of the service. Refer to [Deploying the OCD Service](Deploying the OCD Service) for more information. You can probably do without it.
 

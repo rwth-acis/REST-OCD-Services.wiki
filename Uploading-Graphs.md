@@ -4,4 +4,4 @@ For input data sets data can be either xml file or plain text file.
 
 ## XML Data
 
-For xml data 
+For xml data the following parameters are mandatory

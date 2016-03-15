@@ -31,6 +31,11 @@ Optional query parameters are:
 + _creationType_: Meta information desrcibing based on what the graph was created. Allowed values are _REAL_WORLD_ (based on real world data), NEWMAN (based on the Newman Benchmark Model), LFR (based on the LFR Benchmark Model) and _UNDEFINED_. Defaults to _UNDEFINED_.
 + _inputFormat_: The name of the graph input format. Allowed values are _GRAPH_ML_, _WEIGHTED_EDGE_LIST_, _UNWEIGHTED_EDGE_LIST_, _NODE_WEIGHTED_EDGE_LIST_ and _GML_. Note that only some of these format allow to pass edge weights. Defaults to _GRAHP_ML_.
 + _doMakeUndirected_: Optional query parameter. Defines whether directed edges shall be turned into undirected edges (TRUE) or not (FALSE). Defaults to _FALSE_.
++ _startDate_: The start date of the data rows which will take as a graph input.
++ _endDate_: The end date of the data rows which will take as a graph input.
++ _indexPath_: This is a path of the index for making graph faster.
++ _filePath_: This parameter is only for Stack Exchange XML data.
++ _body_: This will be the text of open source developer or learning forums data which would be a plain text file.
 
 ## Retrieve
 

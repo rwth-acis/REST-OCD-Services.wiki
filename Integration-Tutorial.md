@@ -34,8 +34,9 @@ Optional query parameters are:
 + _startDate_: The start date of the data rows which will take as a graph input.
 + _endDate_: The end date of the data rows which will take as a graph input.
 + _indexPath_: This is a path of the index for making graph faster.
-+ _filePath_: This parameter is only for Stack Exchange XML data.
-+ _body_: This will be the text of open source developer or learning forums data which would be a plain text file.
++ _filePath_: This parameter is only for Stack Exchange XML data. This is mandatory for xml data file.
++ _body_: This will be the text of open source developer or learning forums data which would be a plain text file. This is mandatory for Node Content Edge List Graph Input.
+
 
 ## Retrieve
 

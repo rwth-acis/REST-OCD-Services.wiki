@@ -7,7 +7,7 @@ For input data sets data can be either xml file or plain text file.
 
 ### For xml data the following parameters are mandatory for the post request:
 
-* _inputFormat_: XML (The value XML will select the XMLGraphInputAdapter to parse the xml data)
+* _inputFormat_: XML (The value XML will select the _XMLGraphInputAdapter_ to parse the xml data)
 * _startDate_: 2004-01-01 (Starting date from which the data rows are considered)
 * _endDate_: 2004-01-01 (Ending date till which the data rows are considered)
 * _indexPath_: C:\indexes (set the index directory for faster computation)
@@ -28,7 +28,7 @@ After sending the post request, we get the created graphId as the response.
 ![](https://cloud.githubusercontent.com/assets/2042835/13847955/0249cb24-ec50-11e5-81f1-a2b6ffd09313.png)
 
 ### Structure of xml data
-The _XMLGraphInputAdapter _will parse the xml data in a specific format. If the data is not arranged as it should be, the service won’t work. The xml data rows should have those mandatory attributes,
+The _XMLGraphInputAdapter_ will parse the xml data in a specific format. If the data is not arranged as it should be, the service won’t work. The xml data rows should have those mandatory attributes,
 
 **Id**    **ParentId**    **CreationDate**    **Body**    **OwnerUserId**/**OwnerDisplayName**
 

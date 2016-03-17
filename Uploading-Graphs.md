@@ -66,7 +66,7 @@ After sending the post request, we get the created graphId as the response.
 
 ![](https://cloud.githubusercontent.com/assets/2042835/13847954/0237fafc-ec50-11e5-8c07-7d83c74ad5ba.png)
 
-### Structure of xml data
+### Structure of text data
 The _NodeContentEdgeListGraphInputAdapter _will parse the text file in a specific format. If the data is not arranged as it should be, the service won’t work. The text data rows should have those mandatory attributes:
 
 **SENT_BY**	**REPLIES_TO**	**CONTENT**	**DATE**

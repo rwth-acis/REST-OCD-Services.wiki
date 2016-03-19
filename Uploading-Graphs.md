@@ -1,5 +1,5 @@
 # Introduction
-This document will explain briefly how to upload data sets via the `POST /ocd/graphs` method and what should be the mandatory attributes for the data sets. The OCD service support xml data and even plain text files. This documents will also illustrates how the data sets should be arranged.
+OCD service supports structural and content based algorithms. This document will explain how to upload data sets(for content based algorithms) via the `POST /ocd/graphs` method and what should be the mandatory attributes for the data sets. The OCD service support xml data and even plain text files. This documents will also illustrates how the data sets should be arranged.
 
 For input data sets data can be either xml file or plain text file.
 
@@ -15,7 +15,7 @@ For input data sets data can be either xml file or plain text file.
 
 ### Sending post request via swagger ui:
 
-To send the post request to create graph from xml, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Sagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the txt box of Swagger UI and click Explore. Finally all the RESTful apis can be accessed via sagger. For Better understanding please follow the screenshots.
+To send the post request to create graph from xml, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Swagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the text box of Swagger UI and click Explore. Finally all the RESTful apis can be accessed via swagger. For Better understanding please follow the screenshots.
 
 ![](https://cloud.githubusercontent.com/assets/2042835/13848636/f97f8ae4-ec52-11e5-82af-51ddc97cdeda.png)
 
@@ -53,7 +53,7 @@ _N.B._: Id and ParentId is mandatory for structural method and creates eagles be
 
 ### Sending post request via swagger ui:
 
-To send the post request to create graph from xml, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Sagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the text box of Swagger UI and click Explore. Finally all the RESTful apis can be accessed via sagger. For Better understanding please follow the screenshots.
+To send the post request to create graph from xml, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Swagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the text box of Swagger UI and click Explore. Finally all the RESTful apis can be accessed via swagger. For Better understanding please follow the screenshots.
 
 
 ![](https://cloud.githubusercontent.com/assets/2042835/13848636/f97f8ae4-ec52-11e5-82af-51ddc97cdeda.png)

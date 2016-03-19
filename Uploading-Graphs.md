@@ -1,5 +1,5 @@
 # Introduction
-OCD service supports structural and content based algorithms. This document will explain how to upload data sets(for content based algorithms) via the `POST /ocd/graphs` method and what should be the mandatory attributes for the data sets. The OCD service support xml data and even plain text files. This documents will also illustrates how the data sets should be arranged.
+OCD service supports structural and content based algorithms. This document will explain how to upload data sets(for content based algorithms) via the `POST /ocd/graphs` method and what should be the mandatory attributes for the data sets. The OCD service supports xml data of stackexchange and plain text files of OSS or URCH. This documents will also illustrates how the data sets should be arranged.
 
 For input data sets data can be either xml file or plain text file.
 

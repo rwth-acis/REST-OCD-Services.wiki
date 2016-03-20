@@ -1,0 +1,129 @@
+ID	PROJECT	MEDIA_TYPE	HEADER	SENDER	RECEIVER	CONTENT	DATE	PARENT_MSG	THREAD_ID	PAGE_ID
+7	5	pgsql-www                                         	re: note for link change	1	1	
+ Justin Clift wrote:
+ 
+ > Hi guys
+ 
+ > 
+ 
+ > In case anyone gets to this in the next hour or so Im about to go 
+ 
+ > out it was just pointed out that the link on Techdocs to Bruces 
+ 
+ > Performance Tuning guide is now wrong.
+ 
+ > http://archives.postgresql.org
+ 
+ 
+ I added a symlink in my PostgreSQL home directory to fix it.
+ 
+ 
+ 
+ Bruce Momjian http://candle.pha.pa.us
+ 
+ pgmanatcandledotphadotpadotus 610 3591001
+ 
+ If your life is a hard drive 13 Roberts Road
+ 
+ Christ can be your backup. Newtown Square Pennsylvania 19073
+ 
+ 
+ .
+	2003-08-26	6	13	1
+6	5	pgsql-www                                         	re: note for link change	1	2	
+ Justin Clift wrote:
+ 
+ > Hi guys
+ 
+ > 
+ 
+ > In case anyone gets to this in the next hour or so Im about to go 
+ 
+ > out it was just pointed out that the link on Techdocs to Bruces 
+ 
+ > Performance Tuning guide is now wrong.
+ 
+ 
+ I added a symlink to fix it.
+ 
+ 
+ 
+ Bruce Momjian http://candle.pha.pa.us
+ 
+ pgmanatcandledotphadotpadotus 610 3591001
+ 
+ If your life is a hard drive 13 Roberts Road
+ 
+ Christ can be your backup. Newtown Square Pennsylvania 19073
+ 
+ 
+ .
+	2003-08-26	-1	13	1
+9	5	pgsql-www                                         	re: several changes ...	3	2	
+ 
+ 
+ was just rebuilding ... its up and running now ...
+ 
+ 
+ 
+ 
+ On Wed 27 Aug 2003 Andreas GrabmXller wrote:
+ 
+ 
+ > Hi
+ 
+ >
+ 
+ > clicking on the link to http://archives.postgresql.org/pgsqlwww/ just gives me a blank page... not sure if theres something that has to be rebuilt or if its just because there are no posts yet...
+ 
+ >
+ 
+ > OriginalNachricht 
+ 
+ > Von: Marc G. Fournier 
+ 
+ > An: pgsqlwwwatpostgresqldotorg
+ 
+ > Datum: Wednesday August 27 2003 07:51 AM
+ 
+ > Betreff: pgsqlwww Several changes ...
+ 
+ >
+ 
+ > > Also after makign teh archive changes requested Ive enabled pgsqlwww
+ 
+ > > to be on archives as well ...
+ 
+ > >
+ 
+ > > let me know if you notice any problems ...
+ 
+ >
+ 
+ > Mit freundlichen GrxFC;xDF;en
+ 
+ > Andreas GrabmxFC;ller
+ 
+ >
+ 
+ > 
+ 
+ > LetzPlay.de
+ 
+ > Freemail: http://www.letzplay.de/mail
+ 
+ > Forenhosting: http://www.letzplay.de/foren
+ 
+ > end of broadcast
+ 
+ > TIP 5: Have you checked our extensive FAQ?
+ 
+ >
+ 
+ > http://www.postgresql.org/docs/faqs/FAQ.html
+ 
+ >
+ 
+ 
+ .
+	2003-08-28	4	12	1

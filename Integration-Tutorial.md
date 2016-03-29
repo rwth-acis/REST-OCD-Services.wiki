@@ -94,6 +94,28 @@ Creates a new cover by running an overlapping community detection algorithm on t
 where optionally more information may be included to set the algorithm's execution parameters different from the default settings.
 
 Optional query parameters are:
++ _graphId_: The id of graph with which the algorithm would creates cover.
 + _name_: The name for the cover. Defaults to _unnamed_.
 + _algorithm_: The algorithm to execute. Allowed values are _RANDOM_WALK_LABEL_PROPAGATION_ALGORITHM_, _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_, _EXTENDED_SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_, _SSK_ALGORITHM_, _LINK_COMMUNITIES_ALGORITHM_, _WEIGHTED_LINK_COMMUNITIES_ALGORITHM, CLIZZ_ALGORITHM_, _MERGING_OF_OVERLAPPING_COMMUNITIES_ALGORITHM_ and _BINARY_SEARCH_RANDOM_WALK_LABEL_PROPAGATION_ALGORITHM_. Defaults to _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_.
++ _body_: The body is the default parameter for the algorithm selected. If a get request is sent to the running ocd service like this, http://<hostname>:8080/ocd/algorithms/<Name of the algorithm>/parameters/default, a xml will be returned. Just put the xml data in the _body_ perimeter.
++ _contentWeighting_: The default value is false, it can be true when we use content based algorithms.
 + _componentNodeCountFilter_: May be set to a natural number to consider each connected component of a size smaller than the filter as one separate single community (independent of the algorithm).
+
+For example, we upload a graph and we get the graph id 7. Now, we want to run _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_ on it. Before running the algorithm, the default parameters for the algorithm in xml format from `GET /ocd/algorithms/{CoverCreationType}/parameters/default` API should be taken. Diffrent algorithms might have different parameters. The api could be access by swagger. A snapsort is given where the api is accessed by swagger ui,
+
+![](https://cloud.githubusercontent.com/assets/2042835/14109783/0040a5fa-f5c4-11e5-9d12-04f28021f743.png)
+
+After that, make a post request to run the algorithm with the following parameters:
+
++ _graphId_: 7
++ _name_: Email_Cover
++ _algorithm_: _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_
++ _body_: `<?xml version="1.0" encoding="UTF-16"?>`
+`<Parameters><Parameter><Name>memorySize</Name><Value>100</Value></Parameter><Parameter><Name>probabilityThreshold</Name><Value>0.15</Value></Parameter></Parameters>`
++ _contentWeighting_: false
++ _componentNodeCountFilter_: 0
+
+Then a cover is generated with a cover id 103. A snapshot is given for better understanding.
+
+![](https://cloud.githubusercontent.com/assets/2042835/14110285/12d755cc-f5c6-11e5-9fa1-bb7216272376.png)
+![](https://cloud.githubusercontent.com/assets/2042835/14110286/13edf29a-f5c6-11e5-824a-3d81dedbd841.png)

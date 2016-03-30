@@ -7,9 +7,9 @@ The OCD Service is built via Apache Ant. Actually there are two build files, _bu
 When you are going to run the build process the very first time, please make sure to run the target _get_deps_ in order to obtain all dependencies.
 
 There are three dependencies which will be missing and must be added manually to the _lib_ folder:
-+ _sbbi-upnplib-1.0.4.jar_
++ _sbbi-upnplib-1.0.4.jar_ can e download from [here](http://www.java2s.com/Code/Jar/s/Downloadsbbiupnplib104jar.htm).
 + _y.jar_ forms part of the commercial yFiles library by yWorks which is not publicly available. Therefore you will have to add it manually to the project. The Chair i5 of RWTH Aachen University has a license for the library, so please contact somebody to obtain access. This will obviously only be possible if you are somehow affiliated with the Chair.
-+ _yguard.jar_ is a free obfuscation tool by yWorks which is only required for public deployment of the service. Refer to [Deploying the OCD Service](Deploying the OCD Service) for more information. You can probably do without it.
++ _yguard.jar_ is a free obfuscation tool by yWorks which is only required for public deployment of the service. Anybody can download it from this [link](https://www.yworks.com/downloads#yGuard). Refer to [Deploying the OCD Service](Deploying the OCD Service) for more information. You can probably do without it.
 
 In addition to that, as with any LAS2peer service you will have to change the Security Policy Files of your JRE in case that has not already been done. Please refer to the LAS2peer Template Project for more information.
 

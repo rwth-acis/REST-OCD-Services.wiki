@@ -1,7 +1,7 @@
 # Introduction
-OCD service supports structural and content based algorithms. This document will explain how to upload data sets(for content based algorithms) via the `POST /ocd/graphs` method and what should be the mandatory attributes for the data sets. The OCD service supports xml data of stackexchange and plain text files of OSS or URCH. This documents will also illustrates how the data sets should be arranged.
+OCD service supports structural and content based algorithms. This document will explain how to upload data sets(for content based algorithms) via the `POST /ocd/graphs` method and what should be the mandatory attributes for the data sets. The OCD service supports XML data of StackExchange and plain text files of OSS or URCH. This document will also illustrate how the data sets should be arranged. In the last section of this page, a new way for uploading big graphs is introduced.
 
-For input data sets data can be either xml file or plain text file.
+For input data sets data can be either XML file or plain text file.
 
 # XML Data
 
@@ -15,7 +15,7 @@ For input data sets data can be either xml file or plain text file.
 
 ### Sending post request via swagger ui:
 
-To send the post request to create graph from xml, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Swagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the text box of Swagger UI and click Explore. Finally all the RESTful apis can be accessed via swagger. For Better understanding please follow the screenshots.
+To send the post request to create a graph from XML, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Swagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the text box of Swagger UI and click Explore. Finally, all the RESTful APIs can be accessed via swagger. For Better understanding please follow the screenshots.
 
 ![](https://cloud.githubusercontent.com/assets/2042835/13848636/f97f8ae4-ec52-11e5-82af-51ddc97cdeda.png)
 
@@ -40,7 +40,7 @@ Here,
 * _OwnerUserId_: The user id who creates this post. If this attribute is not available OwnerDisplayName will be considered.
 * _OwnerDisplayName_: The display name of the user who creates this post.
 
-_N.B._: Id and ParentId is mandatory for structural method and creates eagles between nodes. Like someone ask question inside another post. So the child post has its own id and also the parent post id. So the post node creates node with the parent node. To get an example of xml data which is supported by OCD service follow this file [stackexAcademia.xml](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/stackexAcademia.xml).
+_N.B._: Id and ParentId are mandatory for the structural method and creates eagles between nodes. Like someone asks a question inside another post. So the child post has its own id and also the parent post id. So the post node creates node with the parent node. To get an example of XML data which is supported by OCD service follow this file [stackexAcademia.xml](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/stackexAcademia.xml).
 
 # Text data
 ### For text files the following parameters are mandatory for the post request:
@@ -53,7 +53,7 @@ _N.B._: Id and ParentId is mandatory for structural method and creates eagles be
 
 ### Sending post request via swagger ui:
 
-To send the post request to create graph from xml, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Swagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the text box of Swagger UI and click Explore. Finally all the RESTful apis can be accessed via swagger. For Better understanding please follow the screenshots.
+To send the post request to create a graph from XML, first follow the steps which are explained in [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service). After that, go to the [Swagger UI Demo](http://petstore.swagger.io/). Then type http://localhost:8080/swagger.json in the text box of Swagger UI and click Explore. Finally, all the RESTful APIs can be accessed via swagger. For Better understanding please follow the screenshots.
 
 
 ![](https://cloud.githubusercontent.com/assets/2042835/13848636/f97f8ae4-ec52-11e5-82af-51ddc97cdeda.png)
@@ -76,3 +76,11 @@ The _NodeContentEdgeListGraphInputAdapter _will parse the text file in a specifi
 * _DATE_: Creation date of the post.
 
 _N.B._: The 1st line of the text file should be the headers of the column. If there is no line break between lines that would be ok and if there is line break that would also alright. To get example of text data which is supported by OCD service follow these files: [JMOL.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/JMOL.txt), [BioJava.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/BioJava.txt), [PGSQL_200.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/PGSQL_200.txt). There are also another text files [UrchTest.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/UrchTest.txt) and [URCH_POSTS.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/URCH_POSTS.txt). But for those two files the attribute CREATION_TIMESTAMP should be changed to DATE.
+
+# Big Graph
+The API `POST ocd/storegraph` can be used to store big graph step by step.
+
+Parameters:
+* _name_: Name of the graph.
+* _body_: The content of the graph which will append with the previous content.
+For example, a graph of 360000 lines could be divided into any number of lines. For instance, that graph is divided into 36 parts and those parts could send step by step. Initially, the name and the content of the first part should send to the 'ocd/storegraph' API. For the rest of the parts, the name should be same and the content should be the text of rest of the parts.

@@ -78,9 +78,15 @@ The _NodeContentEdgeListGraphInputAdapter _will parse the text file in a specifi
 _N.B._: The 1st line of the text file should be the headers of the column. If there is no line break between lines that would be ok and if there is line break that would also alright. To get example of text data which is supported by OCD service follow these files: [JMOL.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/JMOL.txt), [BioJava.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/BioJava.txt), [PGSQL_200.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/PGSQL_200.txt). There are also another text files [UrchTest.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/UrchTest.txt) and [URCH_POSTS.txt](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/URCH_POSTS.txt). But for those two files the attribute CREATION_TIMESTAMP should be changed to DATE.
 
 # Big Graph
+### Store: 
+
 The API `POST ocd/storegraph` can be used to store big graph step by step.
 
 Parameters:
 * _name_: Name of the graph.
 * _body_: The content of the graph which will append with the previous content.
-For example, a graph of 360000 lines could be divided into any number of lines. For instance, that graph is divided into 36 parts and those parts could send step by step. Initially, the name and the content of the first part should send to the 'ocd/storegraph' API. For the rest of the parts, the name should be same and the content should be the text of rest of the parts.
+For example, a graph of 360000 lines could be divided into any number of lines. For instance, that graph is divided into 36 parts and each part contains 10000 lines. Now, those parts could be sent step by step. Initially, the name and the content of the first part should send to the 'ocd/storegraph' API. For rest of the parts, the name should be same and the content should be the text of corresponding the pats.
+
+### Process(Save in database): 
+
+The API `POST /ocd/processgraph` can be used to insert the stored graph into the database. The processgraph API is same as uploading graph methords as described before in [this](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-Tutorial#upload) page. But the graph name is same as the name by which graph was stored. And there is no _body_ parameter of the request. After sending this request, A graph id is genarated.

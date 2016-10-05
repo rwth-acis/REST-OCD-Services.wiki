@@ -13,7 +13,7 @@ Note that this service is based on the [LAS2peer Template Project](https://githu
 
 # The OCD Service API and Web Client
 
-The OCD Service is publicly accessible via `http://beckmann.informatik.rwth-aachen.de:7070/ocd`. Please note that you should get a user account to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. To obtain a user account, please contact a responsible person from Chair i5 of RWTH Aachen University. For information on user authentication please refer to [User Management and Authentication](User Management and Authentication).
+The OCD Service is publicly accessible via `http://dbis.rwth-aachen.de/acis/apps/ocd/login.html`. Please note that you should get a user account to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. To obtain a user account, please contact a responsible person from Chair i5 of RWTH Aachen University. For information on user authentication please refer to [User Management and Authentication](User Management and Authentication).
 
 Along with the service we provide a [web client](http://dbis.rwth-aachen.de/acis/apps/ocd/login.html) on http://dbis.rwth-aachen.de/acis/apps/ocd/login.html which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid user account. The client does also give access to the viewer service which generates svg images for the illustration of graphs and covers.
 

@@ -17,7 +17,6 @@ The OCD Service is publicly accessible via this [link](http://dbis.rwth-aachen.d
 
 Along with the service we provide a [web client](http://dbis.rwth-aachen.de/acis/apps/ocd/login.html) on http://dbis.rwth-aachen.de/acis/apps/ocd/login.html which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid user account. The client does also give access to the viewer service which generates svg images for the illustration of graphs and covers.
 
-Since the service was developed under the Learning Layers Project you can find a Swagger documentation of the service API on http://beckmann.informatik.rwth-aachen.de:7070/ocd/swagger.json.
 
 We additionally provide a brief [Integration Tutorial](Integration Tutorial) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.
 

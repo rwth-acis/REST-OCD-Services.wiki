@@ -30,5 +30,7 @@ There are numerous targets which can be run. This summarizes the most important 
 
 # Potential Issues
 
+Currently, the junit tests might fail if a version of Java newer than 8 is used
+
 ## Linux Users
 The system was mainly tested on Windows so far. For Linux, there is still a small issue with the Ant Build. In case you receive an exception that the database (_db_) could not be created, please do manually remove the directory _db_ from the _ocd/derby_ directory before the build.

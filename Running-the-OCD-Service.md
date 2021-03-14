@@ -2,7 +2,7 @@
 Use `chmod +x <filename>` to allow the execution of the scripts.
 
 # Making Preparations
-Before you start the service you might want to configure the _start_network.bat_ or _start_network.sh_ files first for things such as RAM usage but especially for making your agent accessible after recompilation with the _`--node-id-seed`_ and other las2peer node launcher parameters (see https://github.com/rwth-acis/las2peer-template-project/wiki/L2pNodeLauncher-Commands).
+Before you start the service, you might want to configure the _start_network.bat_ or _start_network.sh_ files first for things such as RAM usage but especially for making your agent accessible after recompilation with the _`--node-id-seed`_ and other las2peer node launcher parameters (see https://github.com/rwth-acis/las2peer-template-project/wiki/L2pNodeLauncher-Commands).
 
 # Running the Service
 Once the database is accessible, you can launch the service on a single node LAS2peer network with the scripts _start_network.bat_ or _start_network.sh_ which are located in the _bin_ directory. The service should be running within a few seconds and be available under the basepath _`http://127.0.0.1:8080/ocd/`_ (Note that your browser will display a 404 if you type in this adress, to see if the service is running check the address without the _`/ocd`_ part instead). You can terminate the process by either typing _exit_ in the interactive console or of course also by any other common means.

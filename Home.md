@@ -13,17 +13,17 @@ Note that this service is based on the [LAS2peer Template Project](https://githu
 
 # The OCD Service API and Web Client
 
-The OCD Service is publicly accessible via this [link](http://dbis.rwth-aachen.de/acis/apps/ocd/login.html). Please note that you should get a user account to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. To obtain a user account, please contact a responsible person from Chair i5 of RWTH Aachen University. For information on user authentication please refer to [User Management and Authentication](User Management and Authentication).
+The OCD Service is publicly accessible via this [link](http://dbis.rwth-aachen.de/acis/apps/ocd/login.html). Please note that you should get a user account to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. To obtain a user account, please contact a responsible person from Chair i5 of RWTH Aachen University. For information on user authentication please refer to [User Management and Authentication](https://github.com/rwth-acis/REST-OCD-Services/wiki/User-Management-and-Authentication).
 
 Along with the service we provide a [web client](http://dbis.rwth-aachen.de/acis/apps/ocd/login.html) on http://dbis.rwth-aachen.de/acis/apps/ocd/login.html which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid user account. The client does also give access to the viewer service which generates svg images for the illustration of graphs and covers.
 
 
-We additionally provide a brief [Integration Tutorial](Integration Tutorial) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.
+We additionally provide a brief [Integration Tutorial](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-Tutorial) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.
 
 # The OCD Service
 
 ## Important
-The OCD Service is largely based on the commercial **yFiles** library. You will only be able to run it yourself if you have access to the archive _y.jar_. The Chair i5 of RWTH Aachen University has a license for that library. If you are affiliated with that institute, please contact somebody to obtain the library. Also, keep in mind that the archive mentioned above must under no circumstances be publicly deployed or otherwise made publicly available. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
+The OCD Service is largely based on the commercial **yFiles** library. You will only be able to run it yourself if you have access to the archive _y.jar_. The Chair i5 of RWTH Aachen University has a license for that library. If you are affiliated with that institute, please contact somebody to obtain the library. Also, keep in mind that the archive mentioned above must under no circumstances be publicly deployed or otherwise made publicly available. Please refer to [Deploying the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Deploying-the-OCD-Service) for more information.
 
 The service also currently requires **Java JDK 8** to be built and most likely also to run it.
 
@@ -32,9 +32,9 @@ The service is developed using the Eclipse IDE, so we recommend you to stick to 
 
 Please refer to the following pages in order to obtain more information about the OCD Service.
 
-+ [Project Structure](Project Structure)
-+ [Build Process](Build Process)
-+ [Running the OCD Service](Running the OCD Service)
-+ [User Management and Authentication](User Management and Authentication)
-+ [Deploying the OCD Service](Deploying the OCD Service)
-+ [Database Configuration](Database Configuration)
++ [Project Structure](https://github.com/rwth-acis/REST-OCD-Services/wiki/Project-Structure)
++ [Build Process](https://github.com/rwth-acis/REST-OCD-Services/wiki/Build-Process)
++ [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service)
++ [User Management and Authentication](https://github.com/rwth-acis/REST-OCD-Services/wiki/User-Management-and-Authentication)
++ [Deploying the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Deploying-the-OCD-Service)
++ [Database Configuration](https://github.com/rwth-acis/REST-OCD-Services/wiki/Database-Configuration)

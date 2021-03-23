@@ -25,7 +25,7 @@ We additionally provide a brief [Integration Tutorial](Integration Tutorial) tha
 ## Important
 The OCD Service is largely based on the commercial **yFiles** library. You will only be able to run it yourself if you have access to the archive _y.jar_. The Chair i5 of RWTH Aachen University has a license for that library. If you are affiliated with that institute, please contact somebody to obtain the library. Also, keep in mind that the archive mentioned above must under no circumstances be publicly deployed or otherwise made publicly available. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
 
-The service also currently requires **Java JDK 8** to be built
+The service also currently requires **Java JDK 8** to be built and most likely also to run it.
 
 ## OCD Service
 The service is developed using the Eclipse IDE, so we recommend you to stick to that tool for any work on this project.

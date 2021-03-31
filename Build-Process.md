@@ -1,18 +1,15 @@
 # Introduction
-The OCD Service is built via Apache Ant. Actually, there are two build files, _build.xml_, and _ocd_build.xml_. Please do only use the _ocd_build.xml_. Note that Eclipse might illustrate errors for the build file because apparently it is not able to resolve the external target dependencies to the second build file correctly. This should not cause an issue.
+The OCD Service is built via Apache Ant. Actually, there are two build files, _build.xml_, and _ocd_build.xml_. Please do only use the _ocd_build.xml_. Note that Eclipse might illustrate errors for the build file because apparently it is not able to resolve the external target dependencies to the second build file correctly. This should not cause an issue. It is highly recommended that you build the project with Eclipse (To use Java 8 you may have to go with the Eclipse IDE for Java EE Developers variant) as this is the environment used during development and therefore the best tested one.
 
 # Executing the Build Process
 
 ## First Build
 When you are going to run the build process the very first time, please make sure to run the target _get_deps_ in order to obtain all dependencies.
 
-There are four dependencies which will be missing and must be added manually to the _lib_ folder:
-+ _sbbi-upnplib-1.0.4.jar_ can e download from [here](http://www.java2s.com/Code/Jar/s/Downloadsbbiupnplib104jar.htm).
+Due to the yFiles library being commercial, there are three dependencies which will be missing and must be added manually to the _lib_ folder:
 + _y.jar_ forms part of the commercial yFiles library by yWorks which is not publicly available. Therefore you will have to add it manually to the project. The Chair i5 of RWTH Aachen University has a license for the library, so please contact somebody to obtain access. This will obviously only be possible if you are somehow affiliated with the Chair.
 + _yguard.jar_ is a free obfuscation tool by yWorks which is only required for public deployment of the service. Anybody can download it from this [link](https://www.yworks.com/downloads#yGuard). Refer to [Deploying the OCD Service](Deploying the OCD Service) for more information. You can probably do without it.
 + _ysvg.jar_ is an SVG writer for yFiles Graph2D objects that makes it possible to add useful features to generated SVG diagrams. The library is used for the visualization of graphs and covers.
-
-In addition to that, as with any LAS2peer service, you will have to change the Security Policy Files of your JRE in case that has not already been done. Please refer to the [LAS2peer Template Project](https://github.com/rwth-acis/las2peer-Template-Project) for more information.
 
 ## Linux Users
 Please make sure that the program _ocd/lfr/LfrBenchmarkLinux_ is executable (via `chmod +x <filename>`).
@@ -27,10 +24,11 @@ There are numerous targets which can be run. This summarizes the most important 
 + _setup_database_: This is intended for automatically populating the database for presentation or debugging purposes. It is not required in any way to actually make the database work. The database is set up by running _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ as a jUnit test. You can adapt the code in any way that suits your needs.
 + _all_: Runs all of the above except _setup_database_.
 
+After the build, you can then either start the _start_network.bat_ or _start_network.sh_ files in the bin folder to get the service running, see [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service) for more information.
 
 # Potential Issues
 
-Currently, the build might fail if a version of Java newer than 8 is used and running the service with a version other than 8 is also likely to fail
+Currently, the build might fail if a version of Java newer than 8 is used and running the service with a version other than 8 is also likely to cause errors
 
 ## Linux Users
 The system was mainly tested on Windows so far. For Linux, there is still a small issue with the Ant Build. In case you receive an exception that the database (_db_) could not be created, please do manually remove the directory _db_ from the _ocd/derby_ directory before the build.

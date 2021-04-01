@@ -17,10 +17,10 @@ The _ocd_ directory contains most files apart from the source code which are spe
 + _yGuard_: Any log files of the obfuscation process will be stored here. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
 
 # Other Important Resources
-+ _export_: This directory contains a copy of the service jar, the obfuscated service jar and jUnit test reports. Please refer to [Build Process](Build Process) for more information.
-+ _service_: This directory contains the service jar. Please refer to [Build Process](Build Process) for more information.
-+ _ocd_build.xml_: The build file for the OCD Service. Please do only make use of this build file. Please refer to [Build Process](Build Process) for more information.
-+ _ocd.conf_: Upstart script for the OCD Service. Please refer to [Deploying the OCD Service](Deploying the OCD Service) for more information.
-+ _bin/start_network.bat_ and _bin/start_network.sh_: Skripts for launching the OCD Service. Please refer to [Running the OCD Service](Running the OCD Service) for more information.
-+ _etc/ant_configuration/user.properties_: Ant property file for user agent generation. Please refer to [User Management and Authentication](User Management and Authentication) for more information.
-+ _etc/startup/passphrases.txt_: Password storage for preinstalled users. Please refer to [User Management and Authentication](User Management and Authentication) for more information.
++ _export_: This directory contains a copy of the service jar, the obfuscated service jar and jUnit test reports. Please refer to [Build Process](https://github.com/rwth-acis/REST-OCD-Services/wiki/Build-Process) for more information.
++ _service_: This directory contains the service jar. Please refer to [Build Process](https://github.com/rwth-acis/REST-OCD-Services/wiki/Build-Process) for more information.
++ _ocd_build.xml_: The build file for the OCD Service. Please do only make use of this build file. Please refer to [Build Process](https://github.com/rwth-acis/REST-OCD-Services/wiki/Build-Process) for more information.
++ _ocd.conf_: Upstart script for the OCD Service. Please refer to [Deploying the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Deploying-the-OCD-Service) for more information.
++ _bin/start_network.bat_ and _bin/start_network.sh_: Skripts for launching the OCD Service. Please refer to [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service) for more information.
++ _etc/ant_configuration/user.properties_: Ant property file for user agent generation. Please refer to [User Management and Authentication](https://github.com/rwth-acis/REST-OCD-Services/wiki/User-Management-and-Authentication) for more information.
++ _etc/startup/passphrases.txt_: Password storage for preinstalled users. Please refer to [User Management and Authentication](https://github.com/rwth-acis/REST-OCD-Services/wiki/User-Management-and-Authentication) for more information.

@@ -3,7 +3,6 @@
 * Graph ML
 * GML
 * Weighted, Unweighted, Node Weighted Edgelist
-* Node Content Edgelist (labels/content) instead of weights
 * Adjacency Matrix
 * XGMML
 
@@ -37,7 +36,7 @@ Here,
 _N.B._: Id and ParentId are mandatory for the structural method and creates eagles between nodes. Like someone asks a question inside another post. So the child post has its own id and also the parent post id. So the post node creates node with the parent node. To get an example of XML data which is supported by OCD service follow this file [stackexAcademia.xml](https://raw.githubusercontent.com/wiki/rwth-acis/REST-OCD-Services/demo/stackexAcademia.xml).
 
 
-## Text Content
+## Text Content / Node Content Edgelist
 ### For text files the following parameters are mandatory for the post request:
 
 * _inputFormat_: NODE_CONTENT_EDGE_LIST (The value NODE_CONTENT_EDGE_LIST will select NodeContentEdgeListGraphInputAdapter to parse plain text file)

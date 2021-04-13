@@ -5,10 +5,9 @@
 * Weighted, Unweighted, Node Weighted Edgelist
 * Adjacency Matrix
 * XGMML
-
-# Custom Formats
-* XML Content
-* Text Content
+* Custom Formats
+  * XML Content
+  * Text Content
 
 ## XML Content
 

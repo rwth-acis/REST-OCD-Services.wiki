@@ -1,4 +1,4 @@
-# Formats
+# Graph Formats
 
 * Graph ML
 * GML
@@ -70,3 +70,41 @@ For example, a graph of 360000 lines could be divided into any number of lines. 
 ### Process(Save in database): 
 
 The API `POST /ocd/processgraph` can be used to insert the stored graph into the database. The processgraph API is same as uploading graph methods as described before in [this](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-Tutorial#upload) page. But the graph name should be same as the name by which the graph was stored. And there is no _body_ parameter of the request. After sending this request, A graph id will be generated.
+
+# Cover Formats
+
+## Community Members Lists
+
+Each line of input contains first the name of a community (optional, if a community name is the same as a nodes name in the graph, it will also be considered as a node name) and then the names of the member nodes (Nodes of these names must exist in the actual graph), using the space character (' ') as a delimiter:
+
+**Comm0 Javert Babet Brujon**\
+**Comm1 Valjean Javert Labarre**
+
+Nodes will be considered to have an equal membership degree for each community they are associated with.
+
+## Node Community Lists
+
+Each line of input contains first a node name (which must exist in the actual graph) and then an arbitrary number of community names, using the space character (' ') as a delimiter. There must be exactly one line for each node. An example can be seen below:
+
+**Javert Comm0 Comm2**\
+**Valjean Comm1 Comm2**
+
+Nodes will be considered to have an equal membership degree for all communities they are associated with.
+
+## Labeled Membership Matrix
+
+Each line of input contains first a node name (which must exist in the actual graph) and then n double values (where n is some natural number), using the space character (' ') as a delimiter. The i-th double value of a row will define the node's membership degree for the i-th community. An example of this is seen below:
+
+**Javert 0.4 0.6**\
+**Valjean 0.3 0.7**
+
+There must be exactly one line for each node of the graph and each line must have the same number ("n") of double values.
+
+# Centrality Formats
+
+## Node Value List
+
+Each line of input contains first a node name (which must exist in the actual graph) and then **one** double value, using the space character (' ') as a delimiter:
+
+**Javert 0.8**\
+**Valjean 1.0**

@@ -28,7 +28,7 @@ After the build, you can then either start the _start_network.bat_ or _start_net
 
 # Potential Issues
 
-Currently, the build might fail if a version of Java not equal to 14 (or 8 for the older version of the service) is used and running the service with a version other than this one is also likely to cause errors
+Currently, the build might fail if a version of Java not equal to 14 (or 8 for the older version of the service) is used and running the service with a version other than this one is also likely to cause errors.
 
 ## Linux Users
 The system was mainly tested on Windows so far. For Linux, there is still a small issue with the Ant Build. In case you receive an exception that the database (_db_) could not be created, please do manually remove the directory _db_ from the _ocd/derby_ directory before the build.

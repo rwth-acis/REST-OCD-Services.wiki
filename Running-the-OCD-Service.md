@@ -13,4 +13,4 @@ It is recommended that you use the OCD Service in combination with the web clien
 # Potential Issues
 Your service might run into the _java.lang.outOfMemoryError_, this indicates that the heap size of the program is most likely to small. You can increase the maximum size by adding the -Xmx<SIZE> parameter in the _start_network_ files. For information on how to use it, please refer to the official Documentation [here](https://docs.oracle.com/cd/E13150_01/jrockit_jvm/jrockit/jrdocs/refman/optionX.html).
 
-If you are getting a warning about encryption problems then most likely you forgot to change the Security Policy Files of your JRE. This can also happen after a JRE update. Please refer to the Template Service Project for more information.
+If you are getting a warning about encryption problems then you most likely have to change the Security Policy Files of your JRE. This can also happen after a JRE update. Please refer to the Las2Peer Template Project for more information.

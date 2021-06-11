@@ -2,9 +2,9 @@
 This page gives you an overview over the file structure of the OCD Service Project. The focus will be set on the _ocd_ directory where most service specific files are located (aside from the source code). Some other files will be discussed as well. For more information on the remaining files you may refer to the LAS2peer Template Project or LAS2peer documentation.
 
 # Source Code
-The actual source code of the service is located under _src/main_. The most important class is probably the _src/main/i5/las2peer/services/ocd/ServiceClass.java_ which contains the entire Service API. You will also find the META-INF directory with the persistence.xml that is used for testing purposes. For more information on this aspect take a look at [Database Configuration](Database Configuration).
+The actual source code of the service is located under _src/main_. The most important class is probably the _src/main/i5/las2peer/services/ocd/ServiceClass.java_ which contains the entire Service API. You will also find the META-INF directory with the persistence.xml that is used for testing purposes. For more information on this aspect take a look at [Database Configuration](https://github.com/rwth-acis/REST-OCD-Services/wiki/Database-Configuration).
 
-The source code for the jUnit tests is in _src/test_. This directory includes also the _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ which can be used for database initialisation. For more information please refer to [Build Process](Build Process).
+The source code for the jUnit tests is in _src/test_. This directory includes also the _src/test/i5/las2peer/services/ocd/DatabaseInitializer.java_ which can be used for database initialisation. For more information please refer to [Build Process](https://github.com/rwth-acis/REST-OCD-Services/wiki/Build-Process).
 
 # OCD Directory
 The _ocd_ directory contains most files apart from the source code which are specific to the OCD Service. You will find the following subdirectories.

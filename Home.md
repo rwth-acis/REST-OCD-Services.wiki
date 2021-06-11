@@ -7,15 +7,15 @@ The OCD Service provides means for
 + creating test graphs and covers based on benchmark models
 + executing metrics for measuring cover quality
 
-In combination with the service we also provide a corresponding viewer service that creates illustrations of graphs and covers in svg format and a web frontend to facilitate the access.
+In combination with the service we also provide a corresponding viewer service that creates illustrations of graphs and covers in svg format and a web frontend to facilitate the access and provide further foce graph visualizations.
 
 Note that this service is based on the [LAS2peer Template Project](https://github.com/rwth-acis/LAS2peer-Template-Project). For general information on LAS2peer services, please refer also to that project and to the documentation of the underlying [LAS2peer framework](https://github.com/rwth-acis/LAS2peer). This includes e.g. more detailed information in particular on user management, running LAS2peer services or Swagger Documentation.
 
 # The OCD Service API and Web Client
 
-The OCD Service is publicly accessible via this [link](http://dbis.rwth-aachen.de/acis/apps/ocd/login.html). Please note that you should get a user account to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. To obtain a user account, please contact a responsible person from Chair i5 of RWTH Aachen University. For information on user authentication please refer to [User Management and Authentication](https://github.com/rwth-acis/REST-OCD-Services/wiki/User-Management-and-Authentication).
+The OCD Service is publicly accessible via this [link](https://webocd.dbis.rwth-aachen.de/OCDWebClient/login.html). Please note that you should get a Learning Layers account to use the service. This is to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. For information on user authentication please refer to [User Management and Authentication](https://github.com/rwth-acis/REST-OCD-Services/wiki/User-Management-and-Authentication).
 
-Along with the service we provide a [web client](http://dbis.rwth-aachen.de/acis/apps/ocd/login.html) on http://dbis.rwth-aachen.de/acis/apps/ocd/login.html which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid user account. The client does also give access to the viewer service which generates svg images for the illustration of graphs and covers.
+Along with the service we provide a web client which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid Learning Layers account. We recommend to user the service along with the web client
 
 
 We additionally provide a brief [Integration Tutorial](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-Tutorial) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.

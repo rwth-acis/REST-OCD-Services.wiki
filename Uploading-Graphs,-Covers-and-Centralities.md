@@ -3,7 +3,7 @@
 * Graph ML
 * GML
 * Weighted, Unweighted, Node Weighted Edgelist
-* Adjacency Matrix
+* Adjacency Matrix (Currently only with positive values)
 * XGMML
 * Custom Formats
   * XML Content

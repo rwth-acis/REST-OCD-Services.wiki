@@ -1,9 +1,9 @@
 # Introduction
 This tutorial will give you a brief explanation about how to handle the OCD Service. It explains a few basic requests for e.g. uploading a graph, retrieving the saved graphs, creating a cover from a graph, ...
 
-However this is only a fraction of what the service actually allows. Other functionalities include for instance the execution of metrics to determine the quality of the calculated covers or the computation of benchmark graphs and covers for the generation of standardized testing data. For a complete overview over the Service API you should refer to the OCD Service's Swagger documentation (or the source code).
+However this is only a fraction of what the service actually allows. Other functionalities include for instance the execution of metrics to determine the quality of the calculated covers or the computation of benchmark graphs and covers for the generation of standardized testing data. For a complete overview over the Service API you should refer to the OCD Service's source code.
 
-All responses other than actual graph and cover data (which has the specified output format) are sent in XML format.
+All responses other than actual graph and cover data (which has the specified output format), as well as JSON visualization data are sent in XML format.
 
 # Graphs
 
@@ -101,9 +101,7 @@ Optional query parameters are:
 + _contentWeighting_: The default value is false, it can be true when we use content based algorithms.
 + _componentNodeCountFilter_: May be set to a natural number to consider each connected component of a size smaller than the filter as one separate single community (independent of the algorithm).
 
-For example, we upload a graph and we get the graph id 7. Now, we want to run _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_ on it. Before running the algorithm, the default parameters for the algorithm in xml format from `GET /ocd/algorithms/{CoverCreationType}/parameters/default` API should be taken. Diffrent algorithms might have different parameters. The api could be access by swagger. A snapsort is given where the api is accessed by swagger ui,
-
-![](https://cloud.githubusercontent.com/assets/2042835/14109783/0040a5fa-f5c4-11e5-9d12-04f28021f743.png)
+For example, we upload a graph and we get the graph id 7. Now, we want to run _SPEAKER_LISTENER_LABEL_PROPAGATION_ALGORITHM_ on it. Before running the algorithm, the default parameters for the algorithm in xml format from `GET /ocd/algorithms/{CoverCreationType}/parameters/default` API should be taken. Diffrent algorithms might have different parameters.
 
 After that, make a post request to run the algorithm with the following parameters:
 
@@ -115,7 +113,4 @@ After that, make a post request to run the algorithm with the following paramete
 + _contentWeighting_: false
 + _componentNodeCountFilter_: 0
 
-Then a cover is generated with a cover id 103. A snapshot is given for better understanding.
-
-![](https://cloud.githubusercontent.com/assets/2042835/14110285/12d755cc-f5c6-11e5-9fa1-bb7216272376.png)
-![](https://cloud.githubusercontent.com/assets/2042835/14110286/13edf29a-f5c6-11e5-824a-3d81dedbd841.png)
+Then a cover is generated with a cover id 103.

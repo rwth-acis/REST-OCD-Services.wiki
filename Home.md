@@ -15,7 +15,7 @@ Note that this service is based on the [LAS2peer Template Project](https://githu
 
 The OCD Service is publicly accessible via this [link](https://webocd.dbis.rwth-aachen.de/OCDWebClient/login.html). Please note that you should get a Learning Layers account to use the service. This is to ensure that your data is safe since otherwise anybody can access, alter and delete it anonymously. For information on user authentication please refer to [User Management and Authentication](https://github.com/rwth-acis/REST-OCD-Services/wiki/User-Management-and-Authentication).
 
-Along with the service we provide a web client which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid Learning Layers account. We recommend to user the service along with the web client
+Along with the service we provide a web client which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid Learning Layers account. We recommend to use the service along with the web client.
 
 
 We additionally provide a brief [Integration Tutorial](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-Tutorial) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.

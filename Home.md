@@ -18,7 +18,7 @@ The OCD Service is publicly accessible via this [link](https://webocd.dbis.rwth-
 Along with the service we provide a web client which also has its own [project](https://github.com/rwth-acis/OCD-Web-Client). The client can only be used with a valid Learning Layers account. We recommend to use the service along with the web client.
 
 
-We additionally provide a brief [Integration Tutorial](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-Tutorial) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.
+We additionally provide a brief [Integration Tutorial](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-and-Overview-ofRequests) that shows you the usage of the most important requests so that you can get started with the OCD Service more quickly.
 
 # The OCD Service
 

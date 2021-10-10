@@ -16,7 +16,7 @@ There are a few additional aspects that should be taken under consideration. Fir
 + LICENSE
 + NOTICE
 + README.md
-+ (ocd.conf in the old and build)
++ (ocd.conf in the old ant build)
 
 Please keep in mind again that in the case of a public deployment the yGuard log file must not be deployed.
 

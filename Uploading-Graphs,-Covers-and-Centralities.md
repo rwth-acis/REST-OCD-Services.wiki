@@ -68,7 +68,7 @@ For example, a graph of 360000 lines could be divided into any number of lines. 
 
 ### Process(Save in database): 
 
-The API `POST /ocd/processgraph` can be used to insert the stored graph into the database. The processgraph API is same as uploading graph methods as described before in [this](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-Tutorial#upload) page. But the graph name should be same as the name by which the graph was stored. And there is no _body_ parameter of the request. After sending this request, A graph id will be generated.
+The API `POST /ocd/processgraph` can be used to insert the stored graph into the database. The processgraph API is same as uploading graph methods as described before in [this](https://github.com/rwth-acis/REST-OCD-Services/wiki/Integration-and-Overview-of-Requests#upload) page. But the graph name should be same as the name by which the graph was stored. And there is no _body_ parameter of the request. After sending this request, A graph id will be generated.
 
 # Cover Formats
 

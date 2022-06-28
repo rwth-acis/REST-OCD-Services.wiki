@@ -11,7 +11,7 @@ When you are going to run the build process the very first time, you will need t
 + _ysvg.jar_ is an SVG writer for yFiles Graph2D objects that makes it possible to add useful features to generated SVG diagrams. The library is used for the visualization of graphs and covers. It is available for free on the yWorks website.
 Both libraries then have to be placed into the _yFiles_ folder.
 
-Now, you just have to import the project as a gradle project via eclipse or simply open in via IntelliJ. After the first build, eclipse might still give you errors saying the yFiles jars are missing. To fix this, simply refresh the gradle project via the option you get from right clicking the folder. 
+Now, you just have to import the project as a gradle project via eclipse or simply open it via IntelliJ. After the first build, eclipse might still give you errors saying the yFiles jars are missing. To fix this, simply refresh the gradle project via the option you get from right clicking the folder. 
 
 After the build, you can then either start the _start_network.bat_ or _start_network.sh_ files in the bin folder to get the service running, see [Running the OCD Service](https://github.com/rwth-acis/REST-OCD-Services/wiki/Running-the-OCD-Service) for more information.
 
@@ -25,6 +25,11 @@ There are numerous targets which can be run. This summarizes the most important 
 # Potential Issues
 
 Currently, the build might fail if a version of Java not equal to 14 (or 8 for the older version of the service) is used, even with eclipse in compliance mode for that version, and running the service with a version other than this one is also likely to cause errors.
+
+### IntelliJ
+* You may still need to add the yFiles libraries to the IntelliJ classpath for the IDE to recognise them. For this, click on `File` -> `Project Structure`, open up the folder structure there and for both _main_ and _test_ folders add the ysvg.jar and the y.jar as dependencies.
+
+* Just clicking the "build hammer" on IntelliJ will not work out of the box, you either need to run the gradle build target via the gradle menu or via `Run` -> `Edit Configurations` add a configuration that executes the build target. After you've saved it you can then select this configuration to be executed via the dropdown next to the build hammer.
 
 ## Linux Users
 The system was mainly tested on Windows so far. For Linux, there is still a small issue with the old Ant Build. In case you receive an exception that the database (_db_) could not be created, please do manually remove the directory _db_ from the _ocd_ directory before the build.
